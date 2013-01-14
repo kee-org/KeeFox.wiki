@@ -1,3 +1,7 @@
+This page contains information that some users and reviewers would be interested in but that is too technical to be included in the main user help documentation.
+
+Note that there is a separate page for [developers](en-|-Development) who wish to contribute to the project (as well as information about other ways to contribute)
+
 ## Visual Studio Projects
 
 
