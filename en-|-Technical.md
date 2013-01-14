@@ -1,4 +1,4 @@
-== Visual Studio Projects
+## Visual Studio Projects
 
 
 The KeeFox Visual Studio solution contains the following projects.
@@ -16,7 +16,7 @@ The KeeFox Visual Studio solution contains the following projects.
 **Check For Admin Rights**: This simple native windows executable can determine whether the currently logged on user has administrative privileges on the machine. It is executed automatically before the KeeFox setup page is displayed (just after installing the add-on) in order that the appropriate setup procedure can be presented to the user.
 
 
-== KeePassRPC API
+## KeePassRPC API
 
 Please see these two posts on the KeeFox website:
 
