@@ -1,5 +1,4 @@
 
-
 The Firefox Add-on Messaging Service (FAMS) is an add-on module developed for use in KeeFox but potentially other Firefox add-ons in future.
 
 It provides secure messaging services to Firefox add-ons. Version 1.0 is included with KeeFox 0.9.4. Messages can only be configured at add-on build time. In future it will be possible to deliver messages over the internet. Since all messages are currently bundled with the source code of the application there are no additional security considerations. In future, it will be important to ensure that the authenticity of remotely delivered messages is established before displaying them to add-on users.
@@ -10,8 +9,11 @@ http://keefox.org could become http://keefox.org?Request-Sent-From=FAMS-KeeFox
 The rest of this page refers to the configuration of FAMS within the KeeFox add-on.
 
 There are three types of message that can be delivered:
+
 **Tips**: Hints and tips that will be especially useful for people new to KeeFox, KeePass or password management software.
+
 **Important messages**: Important but rare notices that may be useful to KeeFox users.
+
 **Security notices**: Important security notices that users should not ignore if they wish to remain protected.
 
 Users can configure the frequency at which different types of message are displayed or disable them entirely.
@@ -24,4 +26,4 @@ The tips are the primary reason for the inclusion of FAMS in KeeFox 0.9.4. I hop
 
 The "Important messages" are likely to be rarely updated and rarely displayed - the only one in use for version 1.0 is one that asks the user to rate or review KeeFox so that other potential users can decide if it would be worth installing on their computer.
 
-* That one security incident was the discovery of a flaw in the Windows DLL loading algorithms that affected KeePass and many other Windows applications. A new version of KeePass was quickly released as a precautionary measure and if KeeFox users were able to receive a security notification at the time, I would have issued one to advise upgrading to the newer version of KeePass.
+\* That one security incident was the discovery of a flaw in the Windows DLL loading algorithms that affected KeePass and many other Windows applications. A new version of KeePass was quickly released as a precautionary measure and if KeeFox users were able to receive a security notification at the time, I would have issued one to advise upgrading to the newer version of KeePass.
