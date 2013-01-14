@@ -4,7 +4,7 @@ Starting in KeeFox v 1.1, there is beta support for Thunderbird (email client) i
 
 Currently, the full installer does not run in Thunderbird. Either install in Firefox first using the instructions from keefox.org or this manual or manually install KeePassRPC.
 
-The same add-on works for both Firefox and Thunderbird. It can be downloaded from the Mozilla Add-ons site or search for 'KeeFox' in the Add-ons Manager in Thunderbird.
+The same add-on works for both Firefox and Thunderbird. It can be downloaded from the [Mozilla Add-ons site](https://addons.mozilla.org/en-US/firefox/addon/keefox/) or search for 'KeeFox' in the Add-ons Manager in Thunderbird.
 
 IMPORTANT! You must install the same version in both Firefox and Thunderbird. The Firefox/Thunderbird add-on version must match the KeePassRPC plugin version in KeePass in order for them to communicate with each other.
 
