@@ -34,3 +34,12 @@ Note: See also KPRPC port page.
 
 
 == KeeFox message display configuration dialog
+
+
+
+= Specific configuration information
+
+[Toolbar customisation](Toolbar-customisation)
+[KPRPC port](KPRPC-port)
+[Logging](Logging)
+
