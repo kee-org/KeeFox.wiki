@@ -6,4 +6,4 @@ However, if you want to update the icons or get icons for KeePass entries that w
 
 Just put it in your KeePass plugins folder and restart KeePass to enable it.
 
-If you're not sure where your KeePass plugins folder is, try looking for C:\Program Files\KeePass Password Safe\plugins or search your hard drive for the KeePassRPC.plgx plugin file that KeeFox installed into the folder for you.
+If you're not sure where your KeePass plugins folder is, try looking for _C:\Program Files\KeePass Password Safe\plugins_ or search your hard drive for the KeePassRPC.plgx plugin file that KeeFox installed into the folder for you.
