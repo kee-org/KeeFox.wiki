@@ -2,26 +2,26 @@ KeeFox has many configuration options. We hope that most of the standard setting
 
 Because KeeFox brings together two separate applications and then adds its own set of options there are a few important places to look when you want to configure your KeeFox experience.
 
-== KeeFox options dialog
+## KeeFox options dialog
 
 When you want to make a change that will affect more than one website or password you should look in the KeeFox options panel within Firefox. You can get to this from the main KeeFox button on the KeeFox toolbar.
 
 TODO: Options screenshot
 
-== KeeFox per-site options dialog
+## KeeFox per-site options dialog
 
 Some settings can be applied to only specific sites. Examples at the time of writing are whether you want to display the "save password" bar and a way for advanced users to override some of KeeFox's default form filling behaviour.
 
 TODO: screenshot
 
-== KeePass "Edit entry" (and "Edit group") dialog
+## KeePass "Edit entry" (and "Edit group") dialog
 
 
 When you want to make changes to the way a particular website/username/password behaves you should look in the KeeFox tab on the "Edit entry" dialog in KeePass. You can get to this from the main KeePass application or by right clicking on a login on the KeeFox toolbar.
 
 TODO: img: http://tutorial-section-d.keefox.org/images/neverAutoFillScreenshot.png
 
-== KeePassRPC options
+## KeePassRPC options
 
 KeeFox communicates with KeePass through a plugin called KeePassRPC. You won't generally need to concern yourself with this but there are a couple of options that affect this plugin:
 
@@ -33,13 +33,15 @@ Note: See also KPRPC port page.
 
 
 
-== KeeFox message display configuration dialog
+## KeeFox message display configuration dialog
 
 
 
-= Specific configuration information
+# Specific configuration information
 
-[Toolbar customisation](Toolbar-customisation)
-[KPRPC port](KPRPC-port)
-[Logging](Logging)
+[Toolbar customisation](en-|-Options-|-Toolbar-customisation)
+
+[KPRPC port](en-|-Options-|-KPRPC-port)
+
+[Logging](en-|-Options-|-Logging)
 
