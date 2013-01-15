@@ -3,10 +3,15 @@ KeeFox is developed (for the most part) by one person in spare time around a ful
 Please read about each of the ways that you could help:
 
 [Localisation / Translation](en-|-Contributing-|-Translation)
+
 [Testing](en-|-Contributing-|-Testing)
+
 [Development / source code review](en-|-Development)
+
 [Documentation](en-|-Contributing-|-Documentation)
+
 [Peer support](en-|-Contributing-|-Peer-Support)
+
 [Sharing / marketing](en-|-Contributing-|-Marketing)
 
 Monetary donations can be made via the [Mozilla add-ons website](https://addons.mozilla.org/en-US/firefox/addon/keefox/developers) if you just want to say "thanks".
