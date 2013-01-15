@@ -1,0 +1,5 @@
+If you're a seasoned KeeFox user you would be a highly valued member of the [forum](http://keefox.org/help/forum) community. Many questions on the forum can be answered with only basic (or entirely absent) knowledge of the KeeFox code itself so it's a great way to help out the project even if you don't really understand how it works behind the scenes.
+
+I try to help out in the forum whenever I can but often many days (sometimes weeks) can go by before I can make time to respond to the questions that have built up there. So if you are able to reduce the number of discussions I need to get involved with then it will be a great help, allowing me to spend more time improving KeeFox.
+
+If anyone is interested in becoming a forum moderator then please let me know. I'm currently the only person able to edit or delete others posts (although that pretty much never happens) but if you can demonstrate reliability and dedication to the KeeFox community I'll consider allowing you to moderate the forum too.
