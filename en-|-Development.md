@@ -31,3 +31,19 @@ No other solution configurations are currently used.
 VS2010 does not reliably run post-build events for projects where it determines that no relevant code has changed. JavaScript, XUL, etc. does not appear to be relevant so to ensure your XPI package is actually updated you will need to re-build.
 
 The "Firefox addon" post-build task expects to find the command line version of ZipGenius 6 at "c:\Program Files (x86)\ZipGenius 6\zg.exe". You can modify the path, create a symlink, use an alternative command line zip utility or (if you're more interested in experimenting with KeePassRPC) just skip the XPI packaging step altogether.
+
+## Version numbering
+
+If you make changes to the KeePassRPC plugin you will need to increment the version number in a few places in order to ensure that your new version is installed correctly by the updated version of KeeFox.
+
+To increment the version number in all locations look in:
+
+* AssemblyInfo.cs: AssemblyFileVersion attribute
+
+* KeePassRPCExt.cs: PluginVersion property
+
+* install.rdf
+
+* json.js: clientVersion - near the top of the file
+
+The version number of KPRPC does not have to match that of KeeFox but it should not be higher.
