@@ -54,7 +54,7 @@ Or Thunderbird 5.0 or higher
 ### Mac OSX
 * Unknown
 * You should find it works if you get the latest version of OSX, Mono and KeePass but it's untested
-* To get KeeFox working on a Mac you must install the KeeFox version on the development channel
+* To get KeeFox working on a Mac you must install the KeeFox version from the development channel
 
 KeeFox has not been tested with .NET 4.5 or higher at time of writing but reports from users suggest it works fine (14th January 2013). Ditto for Windows 8 (although obviously there is no support for Metro or RT).
 
