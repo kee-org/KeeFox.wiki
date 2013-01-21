@@ -37,7 +37,7 @@ KeeFox includes a feature that can display messages in a notification bar at the
 
 In future we hope to be able to use this feature to deliver security warnings very quickly (although obviously we hope to not use this feature very much!)
 
-We think the default settings are good but regular KeeFox users may want to alter the behaviour of the "tips" (although of course that will prevent new tips appearing too).
+We think the default settings are good but regular KeeFox users may want to alter the behaviour of the "tips" (although of course disabling them entirely will prevent new tips appearing too).
 
 Each message will only be shown a limited number of times and you can instantly dismiss each message forever when they appear.
 
