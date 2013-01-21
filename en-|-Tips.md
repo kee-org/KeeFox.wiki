@@ -33,3 +33,5 @@ Click on each tip to find out more information or see some more detailed instruc
 [Open source security software like KeePass and KeeFox is more secure than closed source alternatives.](en-|-Tips-|-Open-Source-Safer)
 
 [If you have old KeePass entries without website-specific icons (favicons) try the KeePass Favicon downloader plugin.](en-|-Tips-|-Favicon-Downloader)
+
+[You can configure individual websites to work better with KeeFox.](en-|-Tips-|-Site-Specific)
