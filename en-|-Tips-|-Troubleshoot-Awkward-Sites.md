@@ -1,5 +1,7 @@
 ## Some websites are designed so that they will not work with automated form fillers like KeeFox. Read more about how best to work with these sites.
 
+[TODO: update for 1.2 and point to main troubleshooting page]
+
 Troubleshooting tips when a particular website does not get its login form filled in automatically:
 
 1. Check that your KeePass entry is configured correctly. If in doubt, it is often easiest to log in to the site manually and save the password as a new entry.
