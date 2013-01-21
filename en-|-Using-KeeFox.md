@@ -8,7 +8,7 @@ As with the rest of this Manual, you are encouraged to modify the manual itself 
 
 ## Using the 'Logins' menu to login
 
-TODO: img: http://tutorial-section-c.keefox.org/images/toolbarOverview.png
+![KeeFox toolbar overview](https://github.com/luckyrat/KeeFox/wiki/images/toolbarOverview.png)
 
 The Logins menu (number 3 in the image above) contains all KeePass entries that have a URL. You can use it to quickly log in to a website; when you press the left button of your mouse on an entry within the menu KeeFox will open the URL associated with that entry into the **current tab** and automatically fill and submit the login details stored within the entry.
 
