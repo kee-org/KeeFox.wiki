@@ -26,3 +26,7 @@ Please see these two posts on the KeeFox website:
 
 http://keefox.org/2010/keepassrpc-plugin-technical-overview
 http://keefox.org/2010/keepassrpc-security-and-authentication
+
+## Firefox Add-on Messaging Service (FAMS)
+
+FAMS provides secure messaging services to Firefox add-ons. You can [read more about it here](en-|-Technical-|-FAMS).
