@@ -9,7 +9,7 @@ Each issue can have one or more labels attached. "enhancement", "bug" and "task"
 A closed issue with no label other than the three mentioned above is considered "finished" - it has been implemented, tested and deployed (or will be deployed with the next version of KeeFox). That doesn't mean there are no bugs but normally we'd create a new issue for a bug associated with a "finished" issue.
 
 Other reasons for an issue to be closed are:
-"invalid" - This could mean many things. E.g. it's not a real bug or enhancement request, there is not enough information to define the issue well enough to act upon it, other changes have made it obsolete.
+"invalid" - This could mean many things. E.g. it's not a real bug or enhancement request, there is not enough information to define the issue well enough to act upon it, other changes have made it obsolete, etc.
 
 "wontfix" - For some reason (usually explained in the issue comments) we've decided to not implement the change requested in this issue. Such a state is not a permanent ban on the enhancement or bug fix but it's a good indication that we don't feel that our limited development time should be spent on this particular issue in the foreseeable future.
 
