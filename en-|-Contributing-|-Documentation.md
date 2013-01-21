@@ -16,6 +16,14 @@ Sections are separated by a space, a pipe (line) character and another space.
 
 Language codes are defined by ISO 639-1 (see a list here: http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 
+### Embedding images
+
+To include an image or screenshot in the wiki you need to first upload it to somewhere on the internet. Feel free to put it on your own host space if you want but to help keep everything together in one place it would be better if we could add it to the github wiki directly.
+
+So please upload the image to a temporary location and **post on the [forum](http://keefox.org/help/forum) to let us know** so we can copy it to the wiki for safe-keeping.
+
+### Other documentation
+
 If you have any suggestions about documentation or support information outside of the manual, please post your thoughts and suggestions on the [forum](http://keefox.org/help/forum).
 
 PS: The answers are:
