@@ -6,7 +6,7 @@ It's easy to get started - just look at the Babelzilla website which is dedicate
 
 ## Translating this manual
 
-This manual can be easily translated - just create a new page with the appropriate name. If there is no "home page" for the language you are translating then you'll need to create that too (e.g. [en](en))
+This manual can be easily translated - just create a new page with the appropriate name. If there is no "home page" for the language you are translating then you'll need to create that too (e.g. [en | Home](en-|-Home))
 
 [Find out more about the documentation naming scheme](en-|-Contributing-|-Documentation).
 
