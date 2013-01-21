@@ -18,25 +18,32 @@ Some settings can be applied to only specific sites. Examples at the time of wri
 
 When you want to make changes to the way a particular website/username/password behaves you should look in the KeeFox tab on the "Edit entry" dialog in KeePass. You can get to this from the main KeePass application or by right clicking on a login on the KeeFox toolbar.
 
-![Screenshot of site-specific options dialog](https://github.com/luckyrat/KeeFox/wiki/images/neverAutoFillScreenshot.png)
+![Screenshot of KeePass edit entry dialog](https://github.com/luckyrat/KeeFox/wiki/images/neverAutoFillScreenshot.png)
 
 ## KeePassRPC options
 
 KeeFox communicates with KeePass through a plugin called KeePassRPC. You won't generally need to concern yourself with this but there are a couple of options that affect this plugin:
 
-1.
+1. Immediately edit entries created by KeeFox: This causes an edit entry dialog box to appear as soon as you click "save password" within KeeFox so that you can modify the information being saved without having to find the entry in KeePass afterwards. Default: disabled.
  
-2.
+2. Automatically save KeePass database when KeeFox makes changes: This prevents you from having to manually switch to the KeePass window to click save but some people prefer to control when changes to their database are saved to disk. Default: enabled.
 
-Note: See also KPRPC port page.
-
+Note: See also [KPRPC port page](en-|-Options-|-KPRPC-Port).
 
 
 ## KeeFox message display configuration dialog
 
+KeeFox includes a feature that can display messages in a notification bar at the top of your browser screen. These messages vary in subject matter and importance; they currently include tips that are especially useful to new users and a reminder to write a quick review of KeeFox if you like it.
 
+In future we hope to be able to use this feature to deliver security warnings very quickly (although obviously we hope to not use this feature very much!)
 
-# Specific configuration information
+We think the default settings are good but regular KeeFox users may want to alter the behaviour of the "tips" (although of course that will prevent new tips appearing too).
+
+Each message will only be shown a limited number of times and you can instantly dismiss each message forever when they appear.
+
+You can adjust the behaviour of these messages by clicking on the button at the bottom of the "notifications" tab in KeeFox options.
+
+## Detailed information about some options
 
 [Toolbar customisation](en-|-Options-|-Toolbar-customisation)
 
