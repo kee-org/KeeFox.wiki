@@ -1,6 +1,6 @@
 This is the KeeFox wiki and manual.
 
-You're reading the English version. Maybe one day you'll find some other languages [here](home).
+You're reading the English version. Maybe one day you'll find some other languages [here](https://github.com/luckyrat/KeeFox/wiki).
 
 ## Getting help
 
