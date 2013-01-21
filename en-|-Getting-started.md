@@ -24,7 +24,7 @@ If you are unable to troubleshoot installation problems from the tips at the bot
 
 
 
-When you first install KeeFox it needs to establish a secure connection to KeePass and during this setup process you are given the opportunity to set up a new password database. The options are deliberately minimised to help you to get a typical database up and running quickly. Once you've created the database you need to save it.
+When you first install KeeFox it needs to establish a secure connection to KeePass and during this setup process you are given the opportunity to set up a new password database. The options are deliberately minimised to help you to get a typical database up and running quickly.
 
 If you need to create a new database at a later date you can use the standard KeePass database creation feature which has a few more options but it is understandable if you read the descriptions on the dialog carefully.
 
