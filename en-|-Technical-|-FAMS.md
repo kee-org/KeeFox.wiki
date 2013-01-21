@@ -1,4 +1,3 @@
-
 The Firefox Add-on Messaging Service (FAMS) is an add-on module developed for use in KeeFox but potentially other Firefox add-ons in future.
 
 It provides secure messaging services to Firefox add-ons. Version 1.0 is included with KeeFox 0.9.4. Messages can only be configured at add-on build time. In future it will be possible to deliver messages over the internet. Since all messages are currently bundled with the source code of the application there are no additional security considerations. In future, it will be important to ensure that the authenticity of remotely delivered messages is established before displaying them to add-on users.
@@ -22,7 +21,7 @@ Security notices can not be disabled but it should be noted that FAMS version 1.
 
 The other two categories can be disabled if desired but naturally we recommend that new users in particular should keep the message delivery enabled in order to get the most from using KeeFox.
 
-The tips are the primary reason for the inclusion of FAMS in KeeFox 0.9.4. I hope that they will help some users to get more from KeeFox more quickly than with version 0.9.3. You can see the current list of tips here: https://sourceforge.net/apps/trac/keefox/wiki/Manual/Tips
+The tips are the primary reason for the inclusion of FAMS in KeeFox 0.9.4. I hope that they will help some users to get more from KeeFox more quickly than with version 0.9.3. You can view the [current list of tips](en-|-Tips).
 
 The "Important messages" are likely to be rarely updated and rarely displayed - the only one in use for version 1.0 is one that asks the user to rate or review KeeFox so that other potential users can decide if it would be worth installing on their computer.
 
