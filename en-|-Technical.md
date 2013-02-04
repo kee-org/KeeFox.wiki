@@ -30,3 +30,63 @@ http://keefox.org/2010/keepassrpc-security-and-authentication
 ## Firefox Add-on Messaging Service (FAMS)
 
 FAMS provides secure messaging services to Firefox add-ons. You can [read more about it here](en-|-Technical-|-FAMS).
+
+
+
+
+
+## Using locales.js outside of KeeFox
+
+1) Grab the latest [locales.js](https://github.com/luckyrat/KeeFox/blob/master/Firefox%20addon/KeeFox/modules/locales.js)
+
+2) Include it in your add-on (e.g.: `Components.utils.import("resource://addonNameModules/locales.js");`)
+
+3) Modify it to match your add-on's name:
+
+    var EXPORTED_SYMBOLS = ["KFandFAMSLocalisation"]; => var EXPORTED_SYMBOLS = ["YourAddonNameLocalisation"];
+
+    function KFandFAMSLocalisation(chromeURIs, jsonLocales) => function YourAddonNameLocalisation(chromeURIs, jsonLocales)
+
+4) Initialise:
+
+    this.locale = new YourAddonNameLocalisation(["chrome://addonname/locale/addonname.properties","chrome://addonname/locale/addonname.extra.properties"]);  
+    // This example uses only Chrome URIs but you could pass in JSON directly instead / also.
+
+5) Use in Javascript: 
+
+    locale.$STRF(key, formatArgs); // or locale.$STR(key);
+
+6) Use in XUL:
+
+    window.addEventListener("load", function () {  
+        ...locale.internationaliseElements(this.document,  
+        ['array','of','IDs','of','elements','to','be','processed'],  
+        ['array of attribute names that will be localised','e.g.:','label','tooltiptext','accesskey'] // The text content of each matching element will also be localised
+        );
+    }, false);
+
+### Supplying JSON localisations
+
+You can supply your localisations in JSON format if that's easier (e.g. internet delivery or sharing translation work with a Chrome add-on). Either supply a Chrome localisation JSON object for the user's current locale* or supply a single JSON object that contains translations for all locales. If you're interested in the latter, just use the following example structure as a guide:
+
+    {
+    // This identifies the version of this structure. Maybe it will never be updated but we cover ourselves just in case and  
+    can also use it as a convenient check to establish whether a given chunk of JSON is in this format or in Google Chrome's l10n format
+    "schemaVersion": 1,
+    
+    // Each locale is contained in an object identified by it's code name (the same one used by normal Firefox localisation)
+    "<locale-code>":
+    {
+    // The unique string name identifier contains the translated string value
+    // <string value> can contain replacement placeholders as per .properties files (e.g. %s)
+    "<string name>": "<string value>"
+    }
+    //, More locale objects
+    }    
+    
+\* In practice, I expect a few more hours of work will be needed before the Chrome format is a useful alternative. For example, parameters won't work yet (mainly becuase Chrome takes a different approach to parameter selection but also becuase it's not been a priority for me to implement that feature yet). Feel free to implement and send a pull request. See http://developer.chrome.com/extensions/i18n-messages.html for more details on the Chrome format.
+
+
+
+
+
