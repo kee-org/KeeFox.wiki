@@ -34,7 +34,7 @@ FAMS provides secure messaging services to Firefox add-ons. You can [read more a
 
 
 
-
+<a name="locales"/>
 ## Using locales.js outside of KeeFox
 
 1) Grab the latest [locales.js](https://github.com/luckyrat/KeeFox/blob/master/Firefox%20addon/KeeFox/modules/locales.js)
