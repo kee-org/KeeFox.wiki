@@ -32,6 +32,23 @@ VS2010 does not reliably run post-build events for projects where it determines 
 
 The "Firefox addon" post-build task expects to find the command line version of ZipGenius 6 at "c:\Program Files (x86)\ZipGenius 6\zg.exe". You can modify the path, create a symlink, use an alternative command line zip utility or (if you're more interested in experimenting with KeePassRPC) just skip the XPI packaging step altogether.
 
+## Hacking on the Firefox/Thunderbird Addon without Packaging
+
+If you are going to work on the Firefox/Thunderbird Addon portion of the code, here is the setup. (If you are working in Thunderbird, just substitute Thunderbird wherever it says Firefox)/
+
+1. Create a new profile in Firefox. For all the gory details, click [here](https://developer.mozilla.org/en-US/docs/Setting_up_extension_development_environment). For the essential steps, read on.
+    a. From a command prompt or Run (WIN+R in windows, ALT+F2 in linux), run ```firefox -P -no-remote```. 
+    b. In the dialog that opens, click the __Create Profile...__ button.
+    c. Click __Next__, then enter 'keefoxdev' as the new profile name and then click __Finish__.
+    d. Click __Exit__ to close the Profile Manager. We don't actually want to start Firefox yet.
+2. Create a proxy file to point to your dev directory.
+    a. Browse to the extension directory of the profile that you just created ([need help finding it?](http://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_finding-your-profile-without-opening-firefox))
+    b. If the folder 'extensions' does not exist, create it.
+    c. Create a new file named 'keefox@chris.tomlinson' (name HAS to match id in install.rdf). Set the contents of the file are the full path to the KeeFox addon source code directory (ex. C:\dev\KeeFox\Firefox addon\KeeFox).
+3. Start Firefox using your new profile. ```firefox -P keefoxdev -no-remote``` (-no-remote lets you open your profile in a new process so you can have multiple instances of FireFox running at once)
+4. It should open with a Install Add-on tab asking you 'Allow this installation'. If you don't see this, you probably spelled something wrong and will have to create the proxy file again (it gets deleted automatically).
+5. Restart Firefox and get hacking. (You will have to restart Firefox every time you make changes - there are some add-ons available to make this easier)
+
 ## Version numbering
 
 If you make changes to the KeePassRPC plugin you will need to increment the version number in a few places in order to ensure that your new version is installed correctly by the updated version of KeeFox.
