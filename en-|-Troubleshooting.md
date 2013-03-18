@@ -1,5 +1,6 @@
-
 Try the getting started tutorial http://tutorial.keefox.org/part1 - check the help at the bottom of the page.
+
+Make sure that you have exactly one KeePassRPC.plgx file in your KeePass program folder. KeeFox installs the plugin to a subfolder called "plugins" but KeePass will load any plugin it finds in either its own folder or any subfolder. So if you have manually tweaked the KeePass program folder you might have more than one plgx file installed, possibly an older version.
 
 If you have tried all the basic troubleshooting tips and still can't get KeeFox to see that KeePass is running your Windows certificate store may require some maintenance. This seems to happen most frequently when moving accounts between computers or reinstalling windows.
 
