@@ -100,13 +100,15 @@ KeeFox versions are typically released with up to 3 numbers and optional alphanu
 
 **n3**: Release version. Most minor versions will go through several iterations while being beta tested and while the next minor version number is being developed. Once a minor version has been released as a stable version, release version changes would typically be released only to fix bugs, add/improve language support or ensure support for new changes to KeePass and Firefox.
 
-**ln**: A code letter indicating the stability of a given release followed by a number indicating the number of releases at the level of stability. Current letters are:
+**ln**: A code letter indicating the stability of a given release followed by a number indicating the number of releases at the level of stability. Releases with no letters are considered stable. Current letters are:
 
 b (Beta): A release that may be good enough to become a stable release but which requires more widespread testing by development channel users.
 
 a (Alpha): A release that has passed basic tests and typically will have been used by at least one person for a couple of weeks with no obvious signs of significant problems. Alpha releases may not be feature-complete and are more likely to have unexpected problems than a beta release.
 
 Many releases will appear to be skipped for administrative reasons, to enable easier and faster development and ensure a reliable upgrade path from earlier versions.
+
+When only the major and minor release numbers are mentioned, we're referring to all (or unspecified) releases for that major.minor version of KeeFox.
 
 Here's an example: 1.2.3b7 is the 7th beta release of the 3rd release of KeeFox 1.2
 
