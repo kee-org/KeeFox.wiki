@@ -86,7 +86,27 @@ You can supply your localisations in JSON format if that's easier (e.g. internet
     
 \* In practice, I expect a few more hours of work will be needed before the Chrome format is a useful alternative. For example, parameters won't work yet (mainly becuase Chrome takes a different approach to parameter selection but also becuase it's not been a priority for me to implement that feature yet). Feel free to implement and send a pull request. See http://developer.chrome.com/extensions/i18n-messages.html for more details on the Chrome format.
 
+## Version numbering
 
+KeeFox versions are typically released with up to 3 numbers and optional alphanumeric suffixes:
 
+    n1.n2.n3[ln]
 
+    where n = a number and l = a letter
+
+**n1**: Major version. This was incremented from 0 to 1 to indicate the stable release of the core features required to ensure KeeFox worked well enough for everyday use. An upgrade to 2 may happen one day but exactly what changes would justify such a change is currently unknown.
+
+**n2**: Minor version number. An increase to this number implies a significant number of changes and new features.
+
+**n3**: Release version. Most minor versions will go through several iterations while being beta tested and while the next minor version number is being developed. Once a minor version has been released as a stable version, release version changes would typically be released only to fix bugs, add/improve language support or ensure support for new changes to KeePass and Firefox.
+
+**ln**: A code letter indicating the stability of a given release followed by a number indicating the number of releases at the level of stability. Current letters are:
+
+b (Beta): A release that may be good enough to become a stable release but which requires more widespread testing by development channel users.
+
+a (Alpha): A release that has passed basic tests and typically will have been used by at least one person for a couple of weeks with no obvious signs of significant problems. Alpha releases may not be feature-complete and are more likely to have unexpected problems than a beta release.
+
+Many releases will appear to be skipped for administrative reasons, to enable easier and faster development and ensure a reliable upgrade path from earlier versions.
+
+Here's an example: 1.2.3b7 is the 7th beta release of the 3rd release of KeeFox 1.2
 
