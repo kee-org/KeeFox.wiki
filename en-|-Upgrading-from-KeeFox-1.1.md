@@ -7,6 +7,7 @@ This converts the KeePassRPC configuration in each entry from a collection of un
 For example, the following two advanced strings might be replaced by the JSON string below:
 
 "KPRPC Never Auto Submit":"true"
+
 "KPRPC Priority":"10"
 
 "KPRPC JSON": {
