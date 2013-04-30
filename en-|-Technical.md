@@ -25,6 +25,7 @@ The KeeFox Visual Studio solution contains the following projects.
 Please see these two posts on the KeeFox website:
 
 http://keefox.org/2010/keepassrpc-plugin-technical-overview
+
 http://keefox.org/2010/keepassrpc-security-and-authentication
 
 ## Firefox Add-on Messaging Service (FAMS)
@@ -108,7 +109,7 @@ a (Alpha): A release that has passed basic tests and typically will have been us
 
 Many releases will appear to be skipped for administrative reasons, to enable easier and faster development and ensure a reliable upgrade path from earlier versions.
 
-When only the major and minor release numbers are mentioned, we're referring to all (or unspecified) releases for that major.minor version of KeeFox.
+When only the major and minor release numbers are mentioned, we're referring to all (or unspecified) releases for that major.minor version of KeeFox. Less frequently we'll refer to major.minor.* - so for example, 1.2 is the same as 1.2.x
 
 Here's an example: 1.2.3b7 is the 7th beta release of the 3rd release of KeeFox 1.2
 
