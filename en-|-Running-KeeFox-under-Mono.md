@@ -5,10 +5,15 @@ The following plugin is incompatible with the current KeePass version:
 Have a look at the plugin's website for an appropriate version.
 ````
 
-A: You need to install the mono compiler so that KeePass can compile the plugin.
+A: You need to install the mono compiler and a library so that KeePass can compile the plugin.
 ````
-sudo apt-get install mono-dmcs
+sudo apt-get install mono-dmcs libmono-system-management4.0-cil
 ````
+Alternatively, you can install all of the mono packages.
+````
+sudo apt-get install mono-complete
+````
+
 ----
 Q: Under Ubuntu 11.10 I tried to run KeePass.exe under the default mono install and got the following error message:
 ````
