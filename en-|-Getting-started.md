@@ -18,6 +18,8 @@ Please note that the development snapshot / experimental version has only been t
 
 Most users will be able to simply [install the KeeFox addon from the official Firefox addons website](https://addons.mozilla.org/en-US/firefox/addon/keefox/) and then follow the couple of instructions that KeeFox presents after restarting Firefox.
 
+On Linux, some manual steps are required. See [Installing on Linux](en | Installation | Linux) for the procedure.
+
 If you are unable to troubleshoot installation problems from the tips at the bottom of the [getting started tutorial](http://tutorial.keefox.org/part1), you may want to read about how to perform a manual installation (see below).
 
 ## Creating a database
