@@ -1,10 +1,10 @@
 Think there are gaps in this manual? Things could be explained more clearly? Maybe some information is out of date?
 
-You will find it easy to modify any part of this manual so please go ahead! Just log in with a github account and click "edit page" or "new page".
+You will find it easy to modify any part of this manual so please go ahead! Just log in with a Github account and click "edit page" or "new page".
 
 Please follow this pattern for naming new pages:
 
-    <lower-case two letter language code> | [Title Case Section Name] | <Title Case Page Name>
+    <lower-case language code> | [Title Case Section Name] | <Title Case Page Name>
 
 E.g.
 
@@ -14,7 +14,7 @@ Section names are optional and you can use sub-sections too if required (but don
 
 Sections are separated by a space, a pipe (line) character and another space.
 
-Language codes are defined by ISO 639-1 (see a list here: http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+Language codes are defined by ISO 639-1 ([list](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)), or [ISO 639-3](https://en.wikipedia.org/wiki/ISO_639-3) for languages such as `yue` with no two-letter code.
 
 ### Embedding images
 
