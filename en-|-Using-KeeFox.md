@@ -54,4 +54,6 @@ KeeFox will save passwords to whichever database is currently "active" in KeePas
 
 You can tell KeeFox which database you want to open first when launching KeePass - just look in the Options/Advanced panel.
 
+## Configuring matching URLs
 
+As well as the standard URL in your KeePass entry, you can attach any number of additional URLs to each KeePass entry. This is the "alternative URL" technique that is mentioned in the getting started tutorial but it's possible to get very fine control over the URLs that an entry matches so we've explained the main concepts and included examples on the [alternative URLs](en-|-Using-KeeFox-|-Alternative-URLs) page.
