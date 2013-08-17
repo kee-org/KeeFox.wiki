@@ -6,20 +6,28 @@ You can change the network port that KPRPC and Firefox communicate on. This can 
 
 First, go to KeeFox options and select the Advanced tab, then enter a suitable number into the "Communicate with KeePass using this TCP/IP port" box.
 
-If the port is not set, or set to an invalid number, the default of 12536 will be used.
+**KeeFox < 1.3:** If the port is not set, or set to an invalid number, the default of 12536 will be used.
+
+**KeeFox >= 1.3:** If the port is not set, or set to an invalid number, the default of 12546 will be used.
 
 The second step is to tell KeePassRPC that you want to use that particular port. You can either...
 
-1) Find your [KeePass configuration file](http://keepass.info/help/base/configuration.html) and set the port in that file - (while KeePass is closed) insert the following to the <Custom> element:
+1) Find your [KeePass configuration file](http://keepass.info/help/base/configuration.html) and set the port in that file - (while KeePass is closed) insert the following to the &lt;Custom&gt; element:
 
-<Item>
+&lt;Item&gt;
 
-    <Key>KeePassRPC.connection.port</Key> <Value>00000</Value>
+**KeeFox < 1.3:**     &lt;Key&gt;KeePassRPC.connection.port&lt;/Key&gt; &lt;Value&gt;00000&lt;/Value&gt;
 
-</Item>
+**KeeFox >= 1.3:**     &lt;Key&gt;KeePassRPC.webSocket.port&lt;/Key&gt; &lt;Value&gt;00000&lt;/Value&gt;
+
+&lt;/Item&gt;
 
 2) Pass a command line parameter to KeePass:
 
-e.g. KeePass.exe -KeePassRPCPort:00000
+**KeeFox < 1.3:** e.g. KeePass.exe -KeePassRPCPort:00000
+
+**KeeFox >= 1.3:** e.g. KeePass.exe -webSocketPort:00000
 
 NB: In some circumstances you can get away without the second step but it will inevitably lead to confusion when KeeFox suddenly stops working or starts communicating with a different KeePass instance so it is highly recommended that you do change it.
+
+Note that when upgrading from KeeFox 1.2 or lower, KeeFox will need to be able to connect on the old (KeeFox &lt; 1.3) port to ensure a smooth upgrade. Once you are running KeeFox &gt;= 1.3 you should be able to block the old port if you want (although this behaviour will not be tested).

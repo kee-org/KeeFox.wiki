@@ -1,0 +1,24 @@
+<font color="#f00">**>> This draft section is about a pre-release version of KeeFox (1.3)**</font>
+
+When KeeFox connects to KeePass with the [KeePassRPC](en-|-Technical-|-KeePassRPC) plugin, it encrypts the communication between Firefox and KeePass to help protect your passwords from some types of [malware](http://en.wikipedia.org/wiki/Malware)
+
+For this encryption to work, there needs to be a secret key/password that is shared between the two communicating partners - in our case that is the KeeFox Firefox add-on and the KeePassRPC KeePass plugin.
+
+Both ends of the connection need to store the secret key in a safe place; the security level you choose will affect where and how these keys are stored.
+
+No matter which security level you use, the actual messages traveling between Firefox and KeePass is encrypted with the highest available security.
+
+### Which security level should I choose?
+
+Most people will be happiest with the medium security level - it provides a good balance of security and convenience. This is a similar level of security that version 1.2 of KeePassRPC offered.
+
+If you want higher security you can either:
+
+1. Enable high security mode which will ask you to type a new short password every time you connect Firefox to KeePass
+
+2. Adjust the "Authorisation expiry time" to increase the frequency of typing a new password
+
+You should only choose the low security mode if you are performing a short-term test to diagnose problems that prevent you from using a higher security level.
+
+Technical detail about exactly what is different between each security level can be found [here](en-|-Technical-|-KeePassRPC-detail#Connection-security)
+

@@ -22,15 +22,17 @@ The KeeFox Visual Studio solution contains the following projects.
 
 ## KeePassRPC API
 
-Please see these two posts on the KeeFox website:
+KeePassRPC is an RPC API and communications protocol for KeePass. You can [read about it here](en-|-Technical-|-KeePassRPC).
 
-http://keefox.org/2010/keepassrpc-plugin-technical-overview
+For information on the legacy KeePassRPC protocol in KeeFox < 1.3, Please see these two posts on the KeeFox website:
 
-http://keefox.org/2010/keepassrpc-security-and-authentication
+http://keefox.org/2010/keepassrpc-plugin-technical-overview (some parts of this are still relevant in KeeFox 1.3+)
+
+http://keefox.org/2010/keepassrpc-security-and-authentication (this is no longer relevant in KeeFox 1.3+)
 
 ## Firefox Add-on Messaging Service (FAMS)
 
-FAMS provides secure messaging services to Firefox add-ons. You can [read more about it here](en-|-Technical-|-FAMS).
+FAMS provides secure messaging services to Firefox add-ons. You can [read about it here](en-|-Technical-|-FAMS).
 
 
 

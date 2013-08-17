@@ -51,6 +51,8 @@ If you are going to work on the Firefox/Thunderbird Addon portion of the code, h
 
 ## Version numbering
 
+<font color="#f00">**>> This section is about a pre-release version of KeeFox (1.3)**</font>
+
 If you make changes to the KeePassRPC plugin you will need to increment the version number in a few places in order to ensure that your new version is installed correctly by the updated version of KeeFox.
 
 To increment the version number in all locations look in:
@@ -59,8 +61,12 @@ To increment the version number in all locations look in:
 
 * KeePassRPCExt.cs: PluginVersion property
 
-* install.rdf
+* kprpcClient.js: clientVersion - near the top of the file
 
-* json.js: clientVersion - near the top of the file
+* install.rdf (you'll want to change this even if you make no changes to KeePassRPC)
 
-The version number of KPRPC does not have to match that of KeeFox but it should not be higher.
+
+
+The version number of KPRPC does not have to match that of KeeFox (install.rdf) but it should not be higher.
+
+In other words, you should never increment the KPRPC version number without upgrading the main KeeFox add-on version number but it is OK to upgrade the KeeFox add-on version number without upgrading the KPRPC version.
