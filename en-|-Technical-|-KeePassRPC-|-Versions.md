@@ -3,8 +3,8 @@ With so many components needed to securely transfer your passwords from KeePass 
 ##KeeFox 1.2.x and lower:
 * Requires Firefox 4 or higher
 * Requires KeePass 2.15 or higher
-* Works with KeePassRPC 1.2.4 and lower (each KeeFox version works with a specific KeePassRPC version which often but not always matches the KeeFox version number)
-* KeePassRPC 1.2.4 and earlier use what is now referred to as the KeePassRPC protocol version 1
+* Works with KeePassRPC 1.2.x and lower (each KeeFox version works with a specific KeePassRPC version which often but not always matches the KeeFox version number)
+* KeePassRPC 1.2.x and earlier use what is now referred to as the KeePassRPC protocol version 1
 
 ##KeeFox 1.3:
 * Requires Firefox 11 or higher
