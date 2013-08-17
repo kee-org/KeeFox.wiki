@@ -30,7 +30,7 @@ Sitting on top of everything is a wrapper that indicates which one of the sub-pr
 
 The KeePassRPC protocol can be in one of 3 modes: **"setup"**, **"jsonrpc"** and **"error"**. While "jsonrpc" is a close match to the standard [json-rpc protocol](http://en.wikipedia.org/wiki/JSON-RPC), the "setup" protocol can be based upon either an [SRP](http://en.wikipedia.org/wiki/Secure_Remote_Password_protocol) or shared key mutual authentication protocol, depending upon the status of any currently saved encryption key.
 
-The normal lifetime of the KPRPC protocol covers the entire time from initial connection to transport disconnection (such as when either the client or server are closed down); it starts with a "setup" stage and then moves to "jsonrpc" for the remainder of the connection lifetime (with some noteable exceptions) as described below:
+The normal lifetime of the KPRPC protocol covers the entire time from initial connection to transport disconnection (such as when either the client or server are closed down); it starts with a "setup" stage and then moves to "jsonrpc" for the remainder of the connection lifetime (with some notable exceptions) as described below:
 
 1a) "setup": Initial connection establishment through a slightly modified SRP negotiation resulting in a shared secret encryption key.
 
@@ -71,7 +71,7 @@ All messages are structured in JSON as per the following specification-by-exampl
                             // (depending on whether it's the client or server sending
                             // this message)
 
-        // version numbers are the 32 bit representation of 3 seperate unsigned bytes
+        // version numbers are the 32 bit representation of 3 separate unsigned bytes
         // which represent the three most significant standard .NET version parameters
         // and are described in the manual section about versions:
         // https://github.com/luckyrat/KeeFox/wiki/en-|-Technical#version-numbering
@@ -88,7 +88,7 @@ All messages are structured in JSON as per the following specification-by-exampl
 
         clientDisplayName: "KeeFox", // In practice this value won't change across
                                      // languages for KeeFox but maybe some other
-                                     // KPRPC clients might want that functionaility
+                                     // KPRPC clients might want that functionality
 
         clientDisplayDescription": "KeeFox is a Firefox add-on...",
         
@@ -104,7 +104,7 @@ All messages are structured in JSON as per the following specification-by-exampl
 
 Stage 1a is an SRP negotiation with a small tweak: the password is randomly selected by the server and presented to the user, rather than being chosen by the user in an initial registration phase. The user then acts as a side-channel to securely supply the password to the client.
 
-We use SRP because of its desireable security properties and patent-free design. In this initial protocol design we have no need for the server to persist the computed password hash. A few minor changes will be required if we want to persist the password for any reason in future.
+We use SRP because of its desirable security properties and patent-free design. In this initial protocol design we have no need for the server to persist the computed password hash. A few minor changes will be required if we want to persist the password for any reason in future.
 
 SRP allows the user to enter a relatively weak password to authenticate the link between the KeePassRPC client and server while protecting this password from MITM attacks and brute force guessing.
 
@@ -132,18 +132,13 @@ With reference to the [SRP-6a protocol](http://srp.stanford.edu/design.html), th
 The KeePassRPC implementation groups these steps together and arranges them as indicated below.
 
 1. json.js:setup() - This client function = SRP step 1
-
     * The initilisation of the SRPc class on the client defines many of the variables that are needed in later steps.
         * k = H2(N,g) where H2 is based on SHA-1 as per the SRP [demo](http://srp.stanford.edu/demo/demo.html).
-
     * Client also sends a "securityLevel" int to the server so that the server can reject the client if its security level is too low
 
 2. KeePassRPCClient.cs:SRPIdentifyToServer() - This server function = SRP step 2, 3 and 7
-
     * Same initialisation variables as on the client are setup here
-
     * Server also sends a "securityLevel" int to the client so that the client can reject the server if its security level is too low
-
     * The server chooses and displays the password at this stage, along with unverified information about the client to aid the user.
 
 3. identifyToClient() - This client function = SRP step 3, 4, 5 and ends with 9
@@ -162,9 +157,9 @@ Note that due to complexities with representing case-sensitive variable names an
 
 ## Stage 1b
 
-The stage 1b protocol is an example of [mutal authentication](https://en.wikipedia.org/wiki/Mutual_authentication). It's a simple protocol, almost identical to the example protocol on [this challenge-response authentication page](https://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication).
+The stage 1b protocol is an example of [mutual authentication](https://en.wikipedia.org/wiki/Mutual_authentication). It's a simple protocol, almost identical to the example protocol on [this challenge-response authentication page](https://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication).
 
-1. Client sends a username and declares its current [security level](en-|-Technical-|-KeePassRPC-detail#Connection-security) to the Server
+1. Client sends a username and declares its current [security level](en-|-Technical-|-KeePassRPC-detail#connection-security) to the Server
 2. Server sends a unique challenge value _sc_ to the client
 3. Client generates unique challenge value _cc_
 4. Client computes _cr_ = _hash_("1" + _secret_ + _sc_ + _cc_)
@@ -189,7 +184,7 @@ We also check the security level required by client and server just in case the 
 
 The stage 2 protocol is [JSON-RPC](http://en.wikipedia.org/wiki/JSON-RPC). As mentioned in the example JSON message above, we encrypt the contents of a standard JSON-RPC message using AES and deliver the cipher text, IV and HMAC. Each JSON-RPC message is encrypted using a different IV and we calculate the HMAC of the cipher text + IV.
 
-SHA-1 is deemed sufficient for the HMAC alogirthm due to the difficulty of constructing a collision within the lifespan of a message travelling between client and server. While SHA-256 would offer greater assurance against unexpected future breaks in the hash algorithm, the extra assurance offered is not currently sufficient to warrant the extra computational overhead of SHA-256.      
+SHA-1 is deemed sufficient for the HMAC algorithm due to the difficulty of constructing a collision within the lifespan of a message travelling between client and server. While SHA-256 would offer greater assurance against unexpected future breaks in the hash algorithm, the extra assurance offered is not currently sufficient to warrant the extra computational overhead of SHA-256.      
 
 ## Errors
 
@@ -228,7 +223,7 @@ The table below explains where the secret key is stored.
 
 The username is a randomly generated UUID which is stored in Firefox about:config unless high security mode is enabled (in which case it is never stored because we might as well use a new username each time alongside the new password).
 
-Note that security levels can be spoofed so they should be used as a convienience for the end-user rather than a guaranteed contract.
+Note that security levels can be spoofed so they should be used as a convenience for the end-user rather than a guaranteed contract.
 
 ## Key expiration
 
@@ -250,14 +245,14 @@ The connection must be:
 
 The current implementation of the KeePassRPC plugin uses web sockets which benefit from the same widespread support and easy addressing of HTTP but with the additional bi-directional communication feature.
 
-An unsecured web socket channel is used because the nature of having two open source applications establish a connection prevents the use of secure asyncronous certificates (unless we want to ask the user to create and pay for valid certificates).
+An unsecured web socket channel is used because the nature of having two open source applications establish a connection prevents the use of secure asynchronous certificates (unless we want to ask the user to create and pay for valid certificates).
 
 An alternative transport protocol could involve establishing connection security at the transport layer but it is un-necessary.
 
 
 ## Encapsulation format
 
-The protocol transfers messages in the JSON format. There are lots of reasons for that and I can't forsee it being a problem but it is theoretically possible to use an alternative encapsulation method - please get in touch to discuss before implementing an alternative because it will take a bit of effort for us to ensure that multiple message encapsulation methods can work side-by-side. In practice, I expect that the benefits of different encapsulation formats will only be realised alongside the use of an alternative transport protocol.
+The protocol transfers messages in the JSON format. There are lots of reasons for that and I can't foresee it being a problem but it is theoretically possible to use an alternative encapsulation method - please get in touch to discuss before implementing an alternative because it will take a bit of effort for us to ensure that multiple message encapsulation methods can work side-by-side. In practice, I expect that the benefits of different encapsulation formats will only be realised alongside the use of an alternative transport protocol.
 
 ## Upgrading from KeePassRPC < 1.3
 
@@ -278,11 +273,11 @@ If you need some extra functionality (e.g. deleting entries from a remote client
 
 ## Source code
 
-Server source code is contained within the [KeePassRPC](https://github.com/luckyrat/KeeFox/tree/master/KeePassRPC) folder
+Server source code is contained within the [KeePassRPC](https://github.com/luckyrat/KeeFox/tree/1.3dev/KeePassRPC) folder
 
-Client source code can be seen in several KeeFox addon files. _jsonrpcClient_ is an object that contains everything needed to pass data between KeeFox and KPRPC; it is defined through a chain of prototype extensions contained within several seperate files.
+Client source code can be seen in several KeeFox addon files. _jsonrpcClient_ is an object that contains everything needed to pass data between KeeFox and KPRPC; it is defined through a chain of prototype extensions contained within several separate files.
 
-While the interaction points between these different files are unspecified, in practice there are only a few (fairly logical) places where the different layers interact; if desirable, we would consider further specification and/or refactoring work to prodeuce more clarity in this area. The files involved in the definition of _jsonrpcClient_ are:
+While the interaction points between these different files are unspecified, in practice there are only a few (fairly logical) places where the different layers interact; if desirable, we would consider further specification and/or refactoring work to produce more clarity in this area. The files involved in the definition of _jsonrpcClient_ are:
 
 * jsonrpcClient.js
 * kprpcClient.js
