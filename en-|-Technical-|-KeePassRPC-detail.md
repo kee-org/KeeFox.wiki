@@ -229,7 +229,7 @@ Note that security levels can be spoofed so they should be used as a convenience
 
 You can set an expiry time for the secret key that KeeFox uses.
 
-The "Authorisation expiry time" configures the maximum time that your authorisation (via the random password) with KeePassRPC will be valid. Set a value in hours from 1 to 43800 (5 years). The default setting is x (1 year). Set this value in the KeePassRPC options window.
+The "Authorisation expiry time" configures the maximum time that your authorisation (via the random password) with KeePassRPC will be valid. Set a value in hours from 1 to 43800 (5 years). The default setting is 8760 (1 year). Set this value in the KeePassRPC options window.
 
 
 ## Transport protocol
