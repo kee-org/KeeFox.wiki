@@ -1,3 +1,5 @@
+Note: Some Mono 3.x versions are unable to run any KeePass plugins so KeeFox can't work with those versions. The latest 3.x versions work fine, as do 2.10.x versions.
+
 Q: Under Debian/Ubuntu/Mint, I installed the keepass2 package. After installing KeeFox, I get the following error:
 ````
 The following plugin is incompatible with the current KeePass version:
