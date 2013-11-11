@@ -1,6 +1,6 @@
 Try the getting started tutorial first: http://tutorial.keefox.org/part1 - check the help at the bottom of that page because it contains some basic troubleshooting advice that is not repeated here.
 
-### KeeFox toolbar button says "Install KeeFox"
+## KeeFox toolbar button says "Install KeeFox"
 
 This suggests that KeeFox has been unable to automatically setup on your system.
 
@@ -15,7 +15,7 @@ If you can't find the setup page try loading it directly by pasting one of the f
 If the setup page doesn't work for some reason, any error message displayed on the page might help but if not you'll probably want to read about how to perform a [manual setup](https://github.com/luckyrat/KeeFox/wiki/en-|-Getting-started#manual-installation). It's fairly straight forward but not as easy and quick as the automatic setup so if you manage to get KeeFox setup and working using the manual method, any tips you can post on the [forum](http://keefox.org/help/forum) to help us understand what situations require a manual setup would be appreciated.
 
 
-### KeeFox toolbar button says "Launch KeePass"
+## KeeFox toolbar button says "Launch KeePass"
 
 KeeFox has found that the basic setup steps have been completed but there could still be other problems preventing the communication messages flowing between Firefox and KeePass. Some common things to look at include:
 * Other security software such as anti-virus or firewall (KeeFox communicates on TCP port 12536 by default)
@@ -41,3 +41,45 @@ Further tips can be found by searching in the forum http://keefox.org/help/forum
 3. If all else fails, you should learn how to use the KeePass auto-type feature. This simulates the typing of keys on your keyboard so with appropriate use of tabs, spaces and other characters you may be able to submit a login through that method. 
 
 Manual copy and paste or drag and drop from KeePass is always possible for the few extreme cases.
+
+Please do let us know on the forum when you find sites that don't work. We'll definitely take a look into it and see if we can improve KeeFox in the future so that it works with even more sites. Unfortunately, we may not always be able to respond to each individual report.
+
+## KeePass tells me that the plugin could not be loaded
+
+When the KeePassRPC plugin does not get loaded correctly, there can be a variety of reasons, most of which will require you to upgrade (or sometimes downgrade) one or more of the components on your system.
+
+### KeeFox 1.2.7 on Windows XP
+
+You might be running an old version of the .NET Framework.
+
+KeeFox 1.2.7 works only with .NET 3 and higher (which comes installed by default with Windows Vista and higher).
+
+You can fix the problem by installing a newer version of the .NET framework from Microsoft's website or by downgrading KeeFox to 1.2.3 (or, if available, upgrading to KeeFox 1.3). You will also have to manually delete the KeePassRPC.plgx plugin from your KeePass plugins folder.
+
+### Linux and Mac users
+
+There are dozens of bugs that affect Mono and KeePass on these platforms. Unfortunately it is not even as straight forward as just installing the latest versions since Mono has a tendency to create new problems when it fixes old ones.
+
+We try to work around as many bugs as possible and most stable versions of KeeFox will work just fine with the versions of Mono and KeePass that were available at the time of the KeeFox release. Getting an old version of KeeFox to work with a new version of KeePass and Mono (or vice versa) may be problematic.
+
+Please make sure you have read the information on this wiki about running KeeFox on Linux/Mono.
+
+### Debug the problem
+
+If the above tips don't help, you can run KeePass from the command line / terminal with some extra parameters to enable some debug logging which may be useful to diagnose the problem (if you don't understand the output, you can post it for others to help with).
+
+The following are the most useful:
+
+--debug : This puts KeePass into debug mode. Sometimes this provides useful information but often it just outputs a generic and meaningless message.
+
+--saveplgxcr : This makes KeePass output detailed information about why it was unable to build the plugin. KeePass will tell you where to find the file with the output.
+
+## KeePassRPC plugin does not load (no error message is displayed)
+
+If you are sure that the KeePassRPC.plgx file is in the correct location, there could be a rare problem preventing the plugin from being loaded by KeePass.
+
+The most likely cause is that the plugin is already running elsewhere on the computer.
+
+Using the "--KPRPCDebug" debug command line option can output more information about the problem to a location of your choosing. E.g.:
+
+--KPRPCDebug=c:\temp\kprpc-debug.log
