@@ -20,7 +20,7 @@ If the setup page doesn't work for some reason, any error message displayed on t
 KeeFox has found that the basic setup steps have been completed but there could still be other problems preventing the communication messages flowing between Firefox and KeePass. Some common things to look at include:
 * Other security software such as anti-virus or firewall (KeeFox communicates on TCP port 12536 by default)
 * Other Firefox add-ons or KeePass plugins that break some part of KeeFox
-* Are you running more than one instance of KeePass or have others that share your computer got KeePass open at the same time? Such a configuration is not guaranteed to work but a search on the forum should result in several hints on how to make it work in most cases.
+* Are you running more than one instance of KeePass or have others that share your computer got KeePass open at the same time? If you are using a KeeFox version lower than 1.3, also see the "KeePassRPC is already listening for connections" section below.
 * Make sure that you have exactly one KeePassRPC.plgx file in your KeePass program folder. KeeFox installs the plugin to a subfolder called "plugins" but KeePass will load any plugin it finds in either its own folder or any subfolder. So if you have manually tweaked the KeePass program folder you might have more than one plgx file installed, possibly an older version.
 
 If you have tried all the basic troubleshooting tips and still can't get KeeFox to see that KeePass is running, your Windows certificate store may require some maintenance. This seems to happen most frequently when moving accounts between computers or reinstalling windows.
@@ -31,6 +31,34 @@ Type "mmc.exe certmgr.msc" into the Windows 7 start menu (http://msdn.microsoft.
 
 Further tips can be found by searching in the forum http://keefox.org/help/forum (and feel free to post your own tips here).
 
+## KeePassRPC is already listening for connections
+
+**KeeFox < 1.3:** This error message is new in KeeFox 1.3 but the same problem could occur in earlier versions - the only symptom is that the KeePassRPC plugin does not load - see the section below for ways to debug the problem to verify if it is related to the issues that cause this error message to appear in KeeFox 1.3 and above.
+
+If you see this error message when you start KeePass, KeeFox will be unable to connect to KeePass to access your passwords.
+
+These are the most likely explanations in decreasing order of likelihood:
+
+1. You already have a version of KeePass running
+2. Someone else logged into your computer already has a version of KeePass running
+3. Firefox has blocked access to the port KeePassRPC needs (more detail below)
+4. Another application on your machine is using one of the ports KeePassRPC requires (12536 and 12546)
+
+To help diagnose the cause of the error, you may want to use the Windows 7 resource monitor tool's "network" tab or equivalent monitoring tools on your operating system.
+
+If you need to run more than one instance of KeePass (such as for multiple users on the same machine), you'll need to configure each pair of KeePass and Firefox to [use a different port](en-|-Options-|-KPRPC-Port).
+
+### Firefox port blocking
+
+You can find out if Firefox has blocked the port by looking for an existing connection from Firefox back to itself. This is a rare behaviour where Windows and Firefox combine to establish a connection from and to the same port, essentially locking the port from being used by the KeePassRPC plugin.
+
+Restarting Firefox will resolve this problem.
+
+The problem is more likely to occur when Firefox is left open for a long period of time (probably hours) while KeePass is not open.
+
+We know that the underlying cause is that the list of "dynamic ports" (also known as "[ephemeral ports](https://en.wikipedia.org/wiki/Ephemeral_port)") sometimes includes the two ports that KeePassRPC wants to use.
+
+We do not know how common this configuration is (the Microsoft website says that it will be uncommon so at this stage we will not investigate potential workarounds). Please let us know if you suffer from this problem so we can try to narrow down the circumstances in which it can occur.
 
 ## Troubleshooting tips when a particular website does not get its login form filled in automatically:
 
