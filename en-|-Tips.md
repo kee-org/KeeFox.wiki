@@ -35,3 +35,7 @@ Click on each tip to find out more information or see some more detailed instruc
 [If you have old KeePass entries without website-specific icons (favicons) try the KeePass Favicon downloader plugin.](en-|-Tips-|-Favicon-Downloader)
 
 [You can configure individual websites to work better with KeeFox.](en-|-Tips-|-Site-Specific)
+
+[Keyboard shortcuts can speed up access to many KeeFox features.](en-|-Tips-|-Keyboard-shortcuts)
+
+[KeeFox features can now be found on your context (right mouse click) menu.](en-|-Tips-|-Context-menu)
