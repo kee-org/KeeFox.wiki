@@ -16,6 +16,8 @@ This is a fixed list of metrics that help us to understand the environment in wh
 * Browser (e.g. Firefox 26.0 or Thunderbird 21.5)
 * KeeFox addon version (e.g. 1.3.0)
 * Browser language (e.g. en-US)
+* .NET framework version
+* KeePass version
 * Screen size
 
 ### Usage data
@@ -35,7 +37,13 @@ Usage data is collected immediately and depending on the type of data, sent eith
 1. At a regular interval in batches small enough to prevent any impact on your system
 2. The next time the system information is sent following a browser restart
 
-TODO: how to disable usage collection
+## Controlling data collection
+
+You can disable most of the data collection by setting an "about:config" option. Set "extensions.keefox@chris.tomlinson.metricsUsageDisabled" to a boolean value of "true".
+
+This setting will disable all usage data collection, although an error message may still be sent in the unlikely event that the metrics module is unable to initialise correctly.
+
+TODO: Update instructions for 1.3 main release
 
 ## How the data is analysed
 
