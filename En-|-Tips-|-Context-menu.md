@@ -1,4 +1,4 @@
-Right-clicking on a web page will offer KeeFox features in the menu that appears.
+Right clicking your mouse on the web page will now give you some KeeFox features to help you fill in forms and generate passwords. This can be useful if you can't get to the toolbar for some reason or just don't want to move your mouse quite as far!
 
 The features offered will depend on what part of the page you right click on and the current KeePass status (logged in, logged out or not running).
 
