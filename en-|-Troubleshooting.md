@@ -18,12 +18,14 @@ If the setup page doesn't work for some reason, any error message displayed on t
 ## KeeFox toolbar button says "Launch KeePass"
 
 KeeFox has found that the basic setup steps have been completed but there could still be other problems preventing the communication messages flowing between Firefox and KeePass. Some common things to look at include:
-* Other security software such as anti-virus or firewall (KeeFox communicates on TCP port 12536 by default)
+* Other security software such as anti-virus or firewall (KeeFox communicates on TCP port 12536 and 12546 by default)
 * Other Firefox add-ons or KeePass plugins that break some part of KeeFox
 * Are you running more than one instance of KeePass or have others that share your computer got KeePass open at the same time? If you are using a KeeFox version lower than 1.3, also see the "KeePassRPC is already listening for connections" section below.
 * Make sure that you have exactly one KeePassRPC.plgx file in your KeePass program folder. KeeFox installs the plugin to a subfolder called "plugins" but KeePass will load any plugin it finds in either its own folder or any subfolder. So if you have manually tweaked the KeePass program folder you might have more than one plgx file installed, possibly an older version.
 
-If you have tried all the basic troubleshooting tips and still can't get KeeFox to see that KeePass is running, your Windows certificate store may require some maintenance. This seems to happen most frequently when moving accounts between computers or reinstalling windows.
+### Certificate problems
+
+**This section only applies to KeeFox < 1.3:** If you have tried all the basic troubleshooting tips and still can't get KeeFox to see that KeePass is running, your Windows certificate store may require some maintenance. This seems to happen most frequently when moving accounts between computers or reinstalling windows.
 
 The KeePassRPC plugin that KeeFox uses to communicate with KeePass automatically generates a security certificate which it uses to encrypt the communication between KeePass and KeeFox. If this certificate becomes invalid for any reason or does not match what KeePassRPC and KeeFox are expecting you will need to delete the certificate and reinstall KeeFox (so that it creates a new one).
 
