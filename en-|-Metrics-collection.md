@@ -50,3 +50,11 @@ TODO: Update instructions for 1.3 main release
 To be determined. Count.ly mobile app analytics looks close to what we need but there are just a few concepts that don't quite fit the profile of a Firefox addon. Most other analytics packages are too focussed on mining personal data and marketing demographics from users so they are not a good fit for the type of data KeeFox will be producing.
 
 I expect that initial analysis will be purely text based and ad-hoc to help answer specific questions that arise over the next 6 months but after that we should have enough data to make it worth experimenting with more advanced and pro-active analysis techniques.
+
+## Why we collect this information
+
+As mentioned above, this data will allow us to improve KeeFox and fix problems more quickly than would otherwise be possible.
+
+If you're interested in more detail about the reasons for this change and some background regarding the timing of the change, you can read my response on the following forum thread:
+
+[https://discussions.zoho.com/keefox/topic/keefox-1-3b1-why-in-hell-start-mining-metrics-now-after-all-these-years-what-is-going-on-here-very-suspicious#71684000000389023](https://discussions.zoho.com/keefox/topic/keefox-1-3b1-why-in-hell-start-mining-metrics-now-after-all-these-years-what-is-going-on-here-very-suspicious#71684000000389023)
