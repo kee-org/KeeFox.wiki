@@ -87,7 +87,7 @@ You can supply your localisations in JSON format if that's easier (e.g. internet
     //, More locale objects
     }    
     
-\* In practice, I expect a few more hours of work will be needed before the Chrome format is a useful alternative. For example, parameters won't work yet (mainly becuase Chrome takes a different approach to parameter selection but also becuase it's not been a priority for me to implement that feature yet). Feel free to implement and send a pull request. See http://developer.chrome.com/extensions/i18n-messages.html for more details on the Chrome format.
+\* In practice, I expect a few more hours of work will be needed before the Chrome format is a useful alternative. For example, parameters won't work yet (mainly because Chrome takes a different approach to parameter selection but also because it's not been a priority for me to implement that feature yet). Feel free to implement and send a pull request. See http://developer.chrome.com/extensions/i18n-messages.html for more details on the Chrome format.
 
 ## Version numbering
 
