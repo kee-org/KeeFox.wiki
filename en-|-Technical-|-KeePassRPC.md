@@ -4,6 +4,16 @@ In order to transfer passwords to and from KeePass, KeeFox needs to install a Ke
 
 Provided that you are running a new enough version of Firefox and KeePass, the upgrade to KeeFox 1.3 or higher will be smooth and easy so most users won't need to worry about the information here but you might want to read about [upgrading from KeeFox 1.2](en-|-Upgrading-from-KeeFox-1.2) or the more [general information about different versions](en-|-Technical-|-KeePassRPC-|-Versions).
 
+When first installing or upgrading to KeeFox 1.3 you will find two corresponding dialogs on your system asking for a one-time password to secure the new connection, one from Firefox and one from KeePass. Simply put the password from the KeePass dialog into the Firefox dialog, click OK and wait a few seconds while the password is verified.
+
+![Screenshot of Connection authorisation KeePass dialog](https://github.com/luckyrat/KeeFox/wiki/images/KeeFox-Authorise-A-New-Connection.png)
+
+![Screenshot of Connection authorisation Firefox dialog](https://github.com/luckyrat/KeeFox/wiki/images/KeeFox-Authorisation.png)
+
+By default you will have to enter a new password once per year to protect against certain forms of attack but this setting is configurable in KeePassRPC options. The password authorisation dialog is there to protect you so do read the information displayed carefully, especially if the dialog appears unexpectedly.
+
+![Screenshot of Connection security KeePassRPC options dialog](https://github.com/luckyrat/KeeFox/wiki/images/KPRPC-Options-Connection-Security.png)
+
 ## What's wrong with KeePassRPC 1.2 and earlier? Why the need for change?
 
 The earlier KeePassRPC protocol is no less secure than it was when conceived 4 years ago but some aspects of the protocol design are less than ideal now that technology has improved.
@@ -19,7 +29,7 @@ The earlier KeePassRPC protocol is no less secure than it was when conceived 4 y
     * it is complex to repair when it goes wrong and there is no easy way for non-technical users to revoke access to unwanted secure connections.
     * The new protocol brings the secret encryption keys under the control of KeePassRPC which will allow for far easier recovery from unforeseen problems.
 
-KeePassRPC 1.3 and above will therefore use a new protocol that builds upon what we've learnt from the first protocol and takes advantage of new technology. You can read more about the benefits and details of the new protocol here. (TODO: link to somewhere)
+KeePassRPC 1.3 and above will therefore use a new protocol that builds upon what we've learnt from the first protocol and takes advantage of new technology.
 
 
 ## What's new in KeePassRPC 1.3?
@@ -38,7 +48,7 @@ The shared encryption key is normally stored for a reasonable length of time but
 
 Once the encryption key has been created, KeePassRPC uses it to protect the contents of messages that are sent using a format called JSON-RPC.
 
-The earlier version of the KeePassRPC protocol also used JSON-RPC but it performed authentication after the establishment of a secure connection. Once the JSON-RPC part of the protocol is in use, the bahvious is very similar to the earlier version of the KeePassRPC protocol.
+The earlier version of the KeePassRPC protocol also used JSON-RPC but it performed authentication after the establishment of a secure connection. Once the JSON-RPC part of the protocol is in use, the behaviour is very similar to the earlier version of the KeePassRPC protocol.
 
 If anything goes wrong with the connection, you might find yourself being asked to enter a new password very frequently. This keeps your passwords secure but will no-doubt get annoying so please ~~search the troubleshooting guide~~ (post on the [forum](http://keefox.org/help/forum) to start with because we have no trouble reports to shoot yet).
 
