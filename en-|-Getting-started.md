@@ -41,9 +41,9 @@ Please see the page on the KeeFox website regarding data [migration](http://keef
 
 Installing the KeeFox add-on through the official [Firefox addons](https://addons.mozilla.org/en-US/firefox/addon/keefox/) site is usually the easiest way to get KeeFox installed but if you need to refer to the system requirements...
 
-Either Firefox 4.0 or higher
+Either Firefox 17.0 or higher
 
-Or Thunderbird 5.0 or higher
+Or Thunderbird 17.0 or higher
 
 ### Windows XP or higher
 * KeePass 2.15 or higher
