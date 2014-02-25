@@ -4,7 +4,7 @@ KeeFox collects anonymous data about the way that it is used and some types of e
 
 No private data will be collected at any time - things like the URLs you visit and the contents of your password database entries will never be collected.
 
-There is an official privacy policy which you should read but this page expands on some aspects of the policy.
+There is an official [privacy policy](https://addons.mozilla.org/en-US/firefox/addon/keefox/privacy/) which you should read but this page expands on some aspects of the policy.
 
 ## Types of collected data
 
@@ -18,7 +18,6 @@ This is a fixed list of metrics that help us to understand the environment in wh
 * Browser language (e.g. en-US)
 * .NET framework version
 * KeePass version
-* Screen size
 
 ### Usage data
 
@@ -39,11 +38,9 @@ Usage data is collected immediately and depending on the type of data, sent eith
 
 ## Controlling data collection
 
-You can disable most of the data collection by setting an "about:config" option. Set "extensions.keefox@chris.tomlinson.metricsUsageDisabled" to a boolean value of "true".
+You can disable most of the data collection by deselecting the relevant option on the Advanced tab of KeeFox Options.
 
 This setting will disable all usage data collection, although an error message may still be sent in the unlikely event that the metrics module is unable to initialise correctly.
-
-TODO: Update instructions for 1.3 main release
 
 ## How the data is analysed
 
