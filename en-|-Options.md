@@ -22,13 +22,21 @@ When you want to make changes to the way a particular website/username/password 
 
 ## KeePassRPC options
 
-KeeFox communicates with KeePass through a plugin called KeePassRPC. You won't generally need to concern yourself with this but there are a couple of options that affect this plugin:
+KeeFox communicates with KeePass through a plugin called KeePassRPC. You won't generally need to concern yourself with this but there are a few options that affect this plugin:
+
+![Screenshot of General KeePassRPC options dialog](https://github.com/luckyrat/KeeFox/wiki/images/KPRPC-Options-General.png)
 
 1. Immediately edit entries created by KeeFox: This causes an edit entry dialog box to appear as soon as you click "save password" within KeeFox so that you can modify the information being saved without having to find the entry in KeePass afterwards. Default: disabled.
  
 2. Automatically save KeePass database when KeeFox makes changes: This prevents you from having to manually switch to the KeePass window to click save but some people prefer to control when changes to their database are saved to disk. Default: enabled.
 
 Note: See also [KPRPC port page](en-|-Options-|-KPRPC-Port).
+
+The other two tabs are concerned with the security of the connection of clients (like KeeFox) to KeePass.
+
+![Screenshot of Connection security KeePassRPC options dialog](https://github.com/luckyrat/KeeFox/wiki/images/KPRPC-Options-Connection-Security.png)
+
+There are more details about connection security in the [KeePassRPC](en-|-Technical-|-KeePassRPC) section of this manual.
 
 
 ## KeeFox message display configuration dialog
