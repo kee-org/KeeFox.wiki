@@ -43,24 +43,11 @@ These are the most likely explanations in decreasing order of likelihood:
 
 1. You already have a version of KeePass running
 2. Someone else logged into your computer already has a version of KeePass running
-3. Firefox has blocked access to the port KeePassRPC needs (more detail below)
-4. Another application on your machine is using one of the ports KeePassRPC requires (12536 and 12546)
+3. Another application on your machine is using one of the ports KeePassRPC requires (12536 and 12546)
 
 To help diagnose the cause of the error, you may want to use the Windows 7 resource monitor tool's "network" tab or equivalent monitoring tools on your operating system.
 
 If you need to run more than one instance of KeePass (such as for multiple users on the same machine), you'll need to configure each pair of KeePass and Firefox to [use a different port](en-|-Options-|-KPRPC-Port).
-
-### Firefox port blocking
-
-You can find out if Firefox has blocked the port by looking for an existing connection from Firefox back to itself. This is a rare behaviour where Windows and Firefox combine to establish a connection from and to the same port, essentially locking the port from being used by the KeePassRPC plugin.
-
-Restarting Firefox will resolve this problem.
-
-The problem is more likely to occur when Firefox is left open for a long period of time (probably hours) while KeePass is not open.
-
-We know that the underlying cause is that the list of "dynamic ports" (also known as "[ephemeral ports](https://en.wikipedia.org/wiki/Ephemeral_port)") sometimes includes the two ports that KeePassRPC wants to use.
-
-We do not know how common this configuration is (the Microsoft website says that it will be uncommon so at this stage we will not investigate potential workarounds). Please let us know if you suffer from this problem so we can try to narrow down the circumstances in which it can occur.
 
 ## Troubleshooting tips when a particular website does not get its login form filled in automatically:
 
