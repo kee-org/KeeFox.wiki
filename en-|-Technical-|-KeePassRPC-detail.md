@@ -196,7 +196,7 @@ SHA-1 is deemed sufficient for the HMAC algorithm due to the difficulty of const
 
 There are a few security options for each end of the connection. Naturally you should select the highest security level that you can but there are lower security options available for those who can't justify the extra time required to use the higher security options.
 
-We strongly recommend NEVER using the low security options unless it's the only way that you can get your computer to establish a connection between KeeFox and KeePassRPC (if that is the case you should ask for help on the forum and be prepared to re-install some faulty parts of your computer, possibly even the entire Windows operating system).
+We strongly recommend NEVER using the low security options unless it's the only way that you can get your computer to establish a connection between KeeFox and KeePassRPC (if that is the case you should ask for help on the forum and be prepared to re-install some faulty parts of your computer).
 
 
 The table below explains where the secret key is stored.
@@ -261,7 +261,7 @@ When a client that has previously offered support for KeePassRPC 1.2 or lower wa
 1. Client tries to connect to the server using the v1.3 protocol
 2. The connection attempt will fail if the version of KeePassRPC is less than 1.3. If the connection succeeds, the v1.3 protocol will kick in as described above but otherwise continue with this upgrade protocol
 3. Client tries to connect to the server using the v1.2 protocol
-4 The server sees that the client version is higher than the version it will accept so it sends a rejection message to the client
+4. The server sees that the client version is higher than the version it will accept so it sends a rejection message to the client
 5. Client receives rejection message and prompts user to install the new version of KeePassRPC
 
 
