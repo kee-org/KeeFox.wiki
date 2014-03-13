@@ -20,14 +20,24 @@ You probably also need to install the Mono compilers:
 Install the [KeeFox Firefox extension](https://addons.mozilla.org/en-US/thunderbird/addon/keefox/) the usual way. Restart Firefox.
 
 ## Install the KeePassRPC plugin
-To communicate with KeePass, KeeFox uses the KeePassRPC plugin. The Firefox extension saves the KeePassRPC plugin to your Firefox profile directory, but you will need to install it manually:
+To communicate with KeePass, KeeFox uses the KeePassRPC plugin. You can use the [PPA](https://en.wikipedia.org/wiki/Personal_Package_Archive) kindly provided by [David Lechner](http://lechnology.com), or you can install it manually.
+
+### Install KeePassRPC using the PPA
+0. Open a terminal window
+0. Type the following commands:
+  0. `sudo apt-add-repository ppa:dlech/keepass2-plugins`
+  0. `sudo apt-get update && sudo apt-get install keefox`
+
+### Install KeePassRPC manually
+The Firefox extension saves the KeePassRPC plugin to your Firefox profile directory, but you will need to install it manually:
 
 0. Create the KeePass plugins directory: `sudo mkdir /usr/lib/keepass2/plugins`
 0. Locate the `KeePassRPC.plgx` file in your Firefox profile directory (by default `~/.mozilla/firefox/[randomstring].default/`), under `/extensions/keefox@chris.tomlinson/deps/`. Chdir to this directory, and install it using
 
          sudo cp 'KeePassRPC.plgx' '/usr/lib/keepass2/plugins/'
 
-0. Start `keepass2` (it should show a dialog while it processes the new plugin) and restart Firefox. A dialog should pop up prompting you to authorize KeeFox.
+### Finalize the installation (for both methods)
+Start `keepass2` (it should show a dialog while it processes the new plugin) and restart Firefox. A dialog should pop up prompting you to authorize KeeFox.
 
 ## Install the Thunderbird extension
 If you want to use KeeFox in Thunderbird, [do so now](en | Thunderbird).
