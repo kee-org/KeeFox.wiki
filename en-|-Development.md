@@ -51,8 +51,6 @@ If you are going to work on the Firefox/Thunderbird Addon portion of the code, h
 
 ## Version numbering
 
-<font color="#f00">**>> This section is about a pre-release version of KeeFox (1.3)**</font>
-
 If you make changes to the KeePassRPC plugin you will need to increment the version number in a few places in order to ensure that your new version is installed correctly by the updated version of KeeFox.
 
 To increment the version number in all locations look in:
