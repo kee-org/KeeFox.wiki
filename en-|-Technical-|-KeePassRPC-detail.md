@@ -1,5 +1,3 @@
-<font color="#f00">**>> This draft section is about a pre-release version of KeeFox (1.3)**</font>
-
 # KeePassRPC technical detail
 
 ## Introduction
