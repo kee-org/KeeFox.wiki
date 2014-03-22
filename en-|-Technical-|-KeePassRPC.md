@@ -1,5 +1,3 @@
-<font color="#f00">**>> This draft section is about a pre-release version of KeeFox (1.3)**</font>
-
 In order to transfer passwords to and from KeePass, KeeFox needs to install a KeePass plugin called KeePassRPC. This plugin can communicate with other applications (not just KeeFox) provided that you allow it. This document explains the changes in KeePassRPC 1.3 (included with KeeFox 1.3) and links to more detailed technical documentation about the new version.
 
 Provided that you are running a new enough version of Firefox and KeePass, the upgrade to KeeFox 1.3 or higher will be smooth and easy so most users won't need to worry about the information here but you might want to read about [upgrading from KeeFox 1.2](en-|-Upgrading-from-KeeFox-1.2) or the more [general information about different versions](en-|-Technical-|-KeePassRPC-|-Versions).
