@@ -1,5 +1,3 @@
-<font color="#f00">**>> This draft section is about a pre-release version of KeeFox (1.3)**</font>
-
 KeeFox collects anonymous data about the way that it is used and some types of errors that occur. This will allow us to improve KeeFox in future and fix problems more quickly.
 
 No private data will be collected at any time - things like the URLs you visit and the contents of your password database entries will never be collected.
