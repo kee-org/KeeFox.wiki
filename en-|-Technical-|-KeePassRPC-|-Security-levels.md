@@ -1,5 +1,3 @@
-<font color="#f00">**>> This draft section is about a pre-release version of KeeFox (1.3)**</font>
-
 When KeeFox connects to KeePass with the [KeePassRPC](en-|-Technical-|-KeePassRPC) plugin, it encrypts the communication between Firefox and KeePass to help protect your passwords from some types of [malware](http://en.wikipedia.org/wiki/Malware)
 
 For this encryption to work, there needs to be a secret key/password that is shared between the two communicating partners - in our case that is the KeeFox Firefox add-on and the KeePassRPC KeePass plugin.
