@@ -1,5 +1,3 @@
-<font color="#f00">**>> This draft section is about a pre-release version of KeeFox (1.3)**</font>
-
 Most users can just update the KeeFox add-on (just like you'd update any other Firefox add-on) and follow the brief instructions to easily upgrade to a newer version (such as KeeFox 1.3).
 
 When first installing or upgrading to KeeFox 1.3 you will find two corresponding dialogs on your system asking for a one-time password to secure the new connection, one from Firefox and one from KeePass. Simply put the password from the KeePass dialog into the Firefox dialog, click OK and wait a few seconds while the password is verified.
