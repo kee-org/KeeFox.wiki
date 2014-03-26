@@ -33,6 +33,35 @@ There could be other problems preventing communication between Firefox and KeePa
 
 When testing, be aware that some applications / add-ons will only prevent the initial connection from KeeFox to KeePass. For example, forcing all localhost traffic through an external proxy using a tool like FoxyProxy will not cause any problem provided that you have already established a connection between Firefox and KeePass (until you close one of those applications). This could be a useful way to work around some problems until third parties resolve the problem at their end, but it could also lead to confusing results if you're not careful when trying to narrow down the cause of your connection problem!
 
+## I have to enter a password every time I load KeeFox
+
+Naturally, there are a lot of passwords involved with a password manager so first let's be clear what password you're being asked to enter.
+
+### KeePassRPC Authorisation
+
+This type of password should appear if you're installing KeeFox for the first time, it's been a long time since you first installed it or you have just upgraded from KeeFox 1.2.x or earlier. You'll be asked to type a random password from a KeePass dialog box into one displayed by Firefox. There are more details and screenshots in the [upgrade notes](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Upgrading-from-KeeFox-1.2). 
+
+If you keep being asked to enter this random password it could be caused by any of the following:
+
+* You are using the default (medium) [security level](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Technical-%7C-KeePassRPC-%7C-Security-levels) and tell Firefox to delete all password data when exiting Firefox. You can check and disable this (unnecessary) option in the main Firefox Options Privacy panel; click on the "Settings" button associated with the custom configuration for "Clear history when Firefox closes"; uncheck the "saved passwords" option.
+* You have set KeeFox (and KeePassRPC) to the high [security level](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Technical-%7C-KeePassRPC-%7C-Security-levels)
+* You have set a very short [expiry time](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Options#keepassrpc-options) for the authorisation
+* Maybe some other reasons we've not come across yet (such as problems with Firefox or KeePass being unable to save their configuration files?)
+
+### Firefox/Thunderbird master password
+
+The Firefox/Thunderbird master password dialog box (sometimes mentioning the "Software security device") is part of Firefox but it can be indirectly displayed by KeeFox. You can read more about the master password [here](https://support.mozilla.org/en-US/kb/use-master-password-protect-stored-logins) and find out how to reset it [here](https://support.mozilla.org/en-US/kb/reset-your-master-password-if-you-forgot-it) (if you do reset it, you'll have to re-authorise the KeeFox connection to KeePass afterwards).
+
+It can be a bit confusing that KeeFox triggers the appearance of this password dialog box because you may have previously associated it with the built-in Firefox password manager. There is [more technical detail here](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Technical-%7C-KeePassRPC-detail#connection-security) but the gist of it is that when you authorise a new connection to KeePass the secret key has to be stored somewhere so that it can be re-used when KeeFox next connects to KeePass.
+
+To allow you to optionally protect this key from specialised malware on your system we store it in the same password store that Firefox would store your usernames and passwords for websites if you used the built-in Firefox password manager. Many people won't need the extra protection of the master password but it's an optional extra layer of security against specialised malware so worth considering alongside your other security protection. 
+
+### Other password dialogs
+
+It's probably unnecessary to mention the KeePass master key dialog but let's cover it for completeness. This dialog is presented by the KeePass password manager, you would have it even without KeeFox installed and it is the main password you need to enter in order to access all the other passwords stored within your KeePass database. There are KeePass options you can set to adjust how frequently you need to enter this password but that's beyond the scope of this manual - check out the support resources at http://keepass.info for more information.
+
+If you're asked for any other passwords, they will be from websites you visit or other browser add-ons. Look for any websites that are set to load every time you start Firefox and try disabling other add-ons if you can't pin down the cause.
+
 ### Certificate problems
 
 **This section only applies to KeeFox < 1.3:** If you have tried all the basic troubleshooting tips and still can't get KeeFox to see that KeePass is running, your Windows certificate store may require some maintenance. This seems to happen most frequently when moving accounts between computers or reinstalling windows.
