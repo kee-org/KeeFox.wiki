@@ -22,7 +22,7 @@ This manual is divided into sections...
 
 [Contributing](en-|-Contributing): Find out how you can help make KeeFox better by contributing some time or skills to the project - there should be something for everyone so please take a look.
 
-[Technical information](en-|-Technical): Most end users won't be interested in this level of technical detail. but it's useful for some people.
+[Technical information](en-|-Technical): Most end users will not be interested in this level of technical detail. but it's useful for some people.
 
 ### Miscellaneous information
 
