@@ -1,6 +1,7 @@
-## The "logged out" and "logged in" statements on the KeeFox toolbar button refer to the state of your KeePass database (whether you have entered your composite master password yet).
-
 KeeFox can only function when you are logged in to your KeePass database; this protects your passwords from unauthorised access.
+
+**The information below only applies to KeeFox versions before 1.4. Newer versions of KeeFox (assuming you run it in Firefox 29 and above) will clearly explain this status in the main panel, as well as indicating a "ready" state by changing the KeeFox icon from grey to colour.**
+
 
 The status message displayed on the matched logins toolbar button will indicate one of three states:
 
