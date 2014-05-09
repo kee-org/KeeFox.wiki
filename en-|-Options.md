@@ -4,7 +4,7 @@ Because KeeFox brings together two separate applications and then adds its own s
 
 ## KeeFox options dialog
 
-When you want to make a change that will affect more than one website or password you should look in the KeeFox options panel within Firefox. You can get to this from the main KeeFox button on the KeeFox toolbar.
+When you want to make a change that will affect more than one website or password you should look in the KeeFox options panel within Firefox. You can get to this from the main KeeFox button or the standard options button in your Firefox addons manager tab.
 
 ![Screenshot of options dialog](https://github.com/luckyrat/KeeFox/wiki/images/keefox-1.2-options.png)
 
@@ -16,7 +16,7 @@ Some settings can be applied to only specific sites. Examples at the time of wri
 
 ## KeePass "Edit entry" (and "Edit group") dialog
 
-When you want to make changes to the way a particular website/username/password behaves you should look in the KeeFox tab on the "Edit entry" dialog in KeePass. You can get to this from the main KeePass application or by right clicking on a login on the KeeFox toolbar.
+When you want to make changes to the way a particular website/username/password behaves you should look in the KeeFox tab on the "Edit entry" dialog in KeePass. You can get to this from the main KeePass application or by right clicking on a login on the KeeFox panel.
 
 ![Screenshot of KeePass edit entry dialog](https://github.com/luckyrat/KeeFox/wiki/images/neverAutoFillScreenshot.png)
 
