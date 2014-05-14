@@ -133,6 +133,8 @@ The following are the most useful:
 
 --saveplgxcr : This makes KeePass output detailed information about why it was unable to build the plugin. KeePass will tell you where to find the file with the output.
 
+--KPRPCDebug= : Output KeePassRPC plugin debug information to a location of your choosing. E.g.: --KPRPCDebug=c:\temp\kprpc-debug.log
+
 ## KeePassRPC plugin does not load (no error message is displayed)
 
 If you are sure that the KeePassRPC.plgx file is in the correct location, there could be a rare problem preventing the plugin from being loaded by KeePass.
