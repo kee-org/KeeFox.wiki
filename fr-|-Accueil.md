@@ -1,6 +1,6 @@
 ## Obtenir de l'aide
 
-Si vous cherchez de l'aide pour KeeFox vous avez,avec un peu de chance, déjà vu la page d'[aide](http://keefox.org/help) principale sur le site web officiel. Si vous ne pouvez trouver ce dont vous avez besoin avec le tutoriel de démarrage ni ce manuel alors dirigez-vous vers le [forum](http://keefox.org/help/forum) et s'il vous plaît envisagez de [contribuer pour améliorer ce manuel](en-|-Contributing-|-Documentation) une fois que votre question est résolue.
+Si vous cherchez de l'aide pour KeeFox vous avez, avec un peu de chance, déjà vu la page d'[aide](http://keefox.org/help) principale sur le site web officiel. Si vous ne pouvez trouver ce dont vous avez besoin avec le tutoriel de démarrage ni ce manuel alors dirigez-vous vers le [forum](http://keefox.org/help/forum) et s'il vous plaît envisagez de [contribuer pour améliorer ce manuel](en-|-Contributing-|-Documentation) une fois que votre question est résolue.
 
 ## Contenus
 
