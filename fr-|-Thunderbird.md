@@ -10,9 +10,9 @@ IMPORTANT! Vous devez installer la même version à la fois dans Firefox et Thun
 
 ## Réglage Initial
 
-If you already have passwords saved in Thunderbird, delete them. PLEASE make sure you know your password before you delete it! Passwords can be deleted by selecting 'Tools > Options... > Security > Passwords (tab) > Saved Passwords...', then clicking 'Remove All'. (There is also a 'Show Passwords' button if you can't remember your passwords.)
+Si vous avez déjà des mots de passe sauvegardés dans Thunderbird, détruisez-les. SVP soyez sûr de connaître votre mot de passe avant de le supprimer! Les mots de passe peuvent être détruits en sélectionnant 'Outils > Options... > Sécurité > Mots de passe (onglet) > Mots de passe enregistrés...', puis cliquer 'Les supprimer tous'. (Il y a aussi un bouton 'Afficher les mots de passe' si vous ne pouvez vous douvenir de vos mots de passe.)
 
-Currently passwords must be manually setup in KeePass
+Actuellement les mots de passe doivent être saisis manuellement dans KeePass.
 
 1. Create a new entry for each email account. You MUST have something in the 'URL' field of the 'Entry' tab. I would suggest the address for webmail access to your email account, but it can be anything. If it is left blank, KeeFox cannot find the additional URL's in the KeeFox tab.
 
