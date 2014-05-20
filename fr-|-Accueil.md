@@ -24,4 +24,4 @@ Ce manuel est divisé en sections...
 
 [Utiliser KeeFox sous Mono](fr-|-Utiliser-KeeFox-sous-Mono)
 
-[Utiliser KeeFox dans Thunderbird](en-|-Thunderbird)
+[Utiliser KeeFox dans Thunderbird](fr-|-Thunderbird)
