@@ -10,20 +10,20 @@ IMPORTANT! Vous devez installer la même version à la fois dans Firefox et Thun
 
 ## Réglage Initial
 
-Si vous avez déjà des mots de passe sauvegardés dans Thunderbird, détruisez-les. SVP soyez sûr de connaître votre mot de passe avant de le supprimer! Les mots de passe peuvent être détruits en sélectionnant 'Outils > Options... > Sécurité > Mots de passe (onglet) > Mots de passe enregistrés...', puis cliquer 'Les supprimer tous'. (Il y a aussi un bouton 'Afficher les mots de passe' si vous ne pouvez vous douvenir de vos mots de passe.)
+Si vous avez déjà des mots de passe sauvegardés dans Thunderbird, détruisez-les. SVP soyez sûr de connaître votre mot de passe avant de le supprimer! Les mots de passe peuvent être détruits en sélectionnant 'Outils > Options... > Sécurité > Mots de passe (onglet) > Mots de passe enregistrés...', puis cliquer 'Les supprimer tous'. (Il y a aussi un bouton 'Afficher les mots de passe' si vous ne pouvez vous souvenir de vos mots de passe.)
 
 Actuellement les mots de passe doivent être saisis manuellement dans KeePass.
 
-1. Create a new entry for each email account. You MUST have something in the 'URL' field of the 'Entry' tab. I would suggest the address for webmail access to your email account, but it can be anything. If it is left blank, KeeFox cannot find the additional URL's in the KeeFox tab.
+1. Créer une nouvelle entrée pour chaque compte email. Vous DEVEZ avoir quelque chose dans le champ 'URL' de l'entrée. Je suggèrerais l'adresse pour un accès par webmail à votre compte email, mais cela peut-être n'importe quoi. Si c'est laissé en blanc, KeeFox ne peut trouver l'URL additionnelle dans l'entrée KeeFox.
 
 2. Add the server host names for your email accounts to the 'URLs' tab (under the 'KeeFox' tab) for each entry. Most email accounts have an incoming server (ex. imap.gmail.com) and an outgoing server (ex. smtp.gmail.com). These host names can be found in Thunderbird by selecting 'Tools > Account Settings...'. The incoming server is listed on the 'Server Settings' for each account. The outgoing servers are listed under 'Outgoing Servers (SMTP)'. Also make sure to insert a URL in the "Entry > URL" field. Otherwise KeeFox ignores the entry.
 
-## Usage
+## Utilisation
 
-Start Thunderbird. (You will want to restart Thunderbird if you just did the initial setup above.) When Thunderbird starts, it should show a dialog box requesting the password for each account. Any matching passwords will be listed to choose from or there will be a message explaining that there were no matching passwords or KeePass is not open. Select the entry that you want to use and the password will automatically be entered.
+Lancer Thunderbird. (Vous devrez redémarrer Thunderbird si vous venez juste de faire la configuration initiale ci-dessus.) Lorsque Thunderbird démarre, il devrait montrer une boîte de dialogue demandant le mot de passe pour chaque compte. Tous les mots de passe correspondants seront listés pour un choix ou il y aura un message expliquant qu'il n'y avait pas de mots de passe correspondants ou que KeePass n'est pas ouvert. Sélectionnez l'entrée que vous voulez utiliser et le mot de passe sera automatiquement entré.
 
-## More Help
+## Plus d'aide
 
-Search for known [issues](https://github.com/luckyrat/KeeFox/issues).
+Rechercher pour des [problèmes connus](https://github.com/luckyrat/KeeFox/issues).
 
-And, as always, you can ask questions and make suggestions on the [KeeFox Forum](https://discussions.zoho.com/keefox).
+Et ,comme toujours, vous pouvez poser des questions et faire des suggestions sur le [forum KeeFox](https://discussions.zoho.com/keefox).
