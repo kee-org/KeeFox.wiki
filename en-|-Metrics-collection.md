@@ -23,7 +23,7 @@ This data contains measurements that help us to understand how KeeFox is used, w
 
 Typical data collected will include things like which parts of the KeeFox user interface you clicked on, changes you've made to default options, errors that occurred within KeeFox and basic statistics about the KeePass databases being used, such as how many databases you have opened.
 
-The initial implementation concentrates on revealing information about the setup process. A few other metrics will be recorded too but I expect further metrics to be added by the time KeeFox 1.4 is released; in particular, we may be able to add useful metrics to KeeFox 1.3 to help us understand how the existing user interface is being used so that we can make improvements in 1.4.
+The initial implementation concentrates on revealing information about the setup process. A few other metrics will be recorded too but I expect further metrics to be added later.
 
 ## How it works
 
