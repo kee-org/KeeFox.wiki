@@ -49,30 +49,50 @@ Compilation of the various utility applications are not covered in this guide. I
 2. Pull the latest source code from git into a local development folder
 3. For smaller scale development you'll probably happy just editing the relevant files with a text editor but if you want to use Visual Studio 2013 Express Web for Intellisense, syntax highlighting, etc. follow the instructions in the next strategy
 
+## Develop and package the KeeFox add-on
 
-## Building KeeFox
+1. Set up a testing Firefox profile
+2. Pull the latest source code from git into a local development folder
+3. Install Visual Studio 2013 Express Web (update 2+)
+4. Actually it is possible to package the XPI without the aid of Visual Studio but taking the time to install and use it now could be beneficial because:
+    1. it is essential for later strategies that need to modify the KeePassRPC plugin too
+    2. the information below can be used as a head start configuration for debugging multiple versions of Firefox
+    3. it is the same configuration used to package the official versions of KeeFox
+5. Create a "Firefox addon\Firefox addon.csproj.user" file in the same directory as the "Firefox addon\Firefox addon.csproj" file
+    1. This allows Visual Studio to automatically take the appropriate action when you ask it to debug KeeFox.
+    2. The example below is complete but you will probably want to tweak a few of the settings in order to match the install locations of the various versions of Firefox installed on your system and the name of your testing profile.
+6. Open "Firefox addon\Firefox addon.csproj" in Visual Studio 2013 Express Web
+7. Press debug (run) while in "Release", "Beta" or "Aurora" mode to launch Firefox.
+8. Install ZipGenius command line client at "c:\Program Files (x86)\ZipGenius 6\zg.exe" (or modify the post-build step to use a different command line zip client). TODO: Probably neater to move to an MSBuild approach using system.io.compression.zipfile
+9. Build in "XPI" configuration to package up the XPI.
 
-KeeFox is built using Visual Studio 2010. Free versions or the MSBuild command line utility should work but are unlikely to be as easy to get started with as the paid version of Visual Studio. You should be able to use newer versions of Visual Studio but any pull requests you submit for inclusion in the main project must work with Visual Studio 2010.
-
-The projects and solution file are configured to ease the automatic build of the multiple components required to make KeeFox work.
-
-You should read about the [different KeeFox components](en-|-Technical).
-
-You can fork the source code from Github. We recommend reviewing the post-build tasks before building KeeFox.
-
-The "Release" configuration and "ReleasePLGX" configuration are similar except:
-
-1. "Release" will produce a KeePassRPC.DLL file during a KeePassRPC post-build event (permits debugging)
-
-2. "ReleasePLGX" results in a KeePassRPC.PLGX file during a KeePassRPC post-build event
-
-3. "ReleasePLGX" packages the necessary files into an XPI file during a "Firefox addon" post-build event
-
-No other solution configurations are currently used.
-
-VS2010 does not reliably run post-build events for projects where it determines that no relevant code has changed. JavaScript, XUL, etc. does not appear to be relevant so to ensure your XPI package is actually updated you will need to re-build.
-
-The "Firefox addon" post-build task expects to find the command line version of ZipGenius 6 at "c:\Program Files (x86)\ZipGenius 6\zg.exe". You can modify the path, create a symlink, use an alternative command line zip utility or (if you're more interested in experimenting with KeePassRPC) just skip the XPI packaging step altogether.
+### "Firefox addon\Firefox addon.csproj.user" sample
+	<?xml version="1.0" encoding="utf-8"?>
+	<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	  <PropertyGroup>
+	    <ProjectView>ProjectFiles</ProjectView>
+	  </PropertyGroup>
+	  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Aurora|AnyCPU'">
+	    <StartProgram>C:\Program Files (x86)\Aurora\firefox.exe</StartProgram>
+	    <StartAction>Program</StartAction>
+	    <StartArguments>-P "Test User" -purgecaches --no-remote</StartArguments>
+	  </PropertyGroup>
+	  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Beta|AnyCPU'">
+	    <StartProgram>C:\Program Files (x86)\Mozilla Firefox Beta\firefox.exe</StartProgram>
+	    <StartAction>Program</StartAction>
+	    <StartArguments>-P "Test User" -purgecaches --no-remote</StartArguments>
+	  </PropertyGroup>
+	  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+	    <StartProgram>C:\Program Files (x86)\Mozilla Firefox\firefox.exe</StartProgram>
+	    <StartAction>Program</StartAction>
+	    <StartArguments>-P "Test User" -purgecaches --no-remote</StartArguments>
+	  </PropertyGroup>
+	  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'XPI|AnyCPU'">
+	    <StartProgram>C:\Program Files (x86)\Mozilla Firefox Beta\firefox.exe</StartProgram>
+	    <StartAction>Program</StartAction>
+	    <StartArguments>-P "Test User" -purgecaches --no-remote</StartArguments>
+	  </PropertyGroup>
+	</Project>
 
 ## Hacking on the Firefox/Thunderbird Addon without Packaging
 
@@ -105,8 +125,38 @@ To increment the version number in all locations look in:
 
 * install.rdf (you'll want to change this even if you make no changes to KeePassRPC)
 
-
-
 The version number of KPRPC does not have to match that of KeeFox (install.rdf) but it should not be higher.
 
 In other words, you should never increment the KPRPC version number without upgrading the main KeeFox add-on version number but it is OK to upgrade the KeeFox add-on version number without upgrading the KPRPC version.
+
+## Visual Studio 2010 users
+
+The KeeFox.sln file should still load up the correct projects at the time of writing but it'll become increasingly likely that you'll need to manually adjust a variety of settings and add/remove changed files before you'll be able to get it to build.
+
+To reduce confusion, I intend to remove the 2010 project files in around one year (mid 2015) so please migrate to a newer build system by then.
+
+The information below is retained for reference for users of older versions of Visual Studio.
+
+### Building KeeFox
+
+KeeFox is built using Visual Studio 2010. Free versions or the MSBuild command line utility should work but are unlikely to be as easy to get started with as the paid version of Visual Studio. You should be able to use newer versions of Visual Studio but any pull requests you submit for inclusion in the main project must work with Visual Studio 2010.
+
+The projects and solution file are configured to ease the automatic build of the multiple components required to make KeeFox work.
+
+You should read about the [different KeeFox components](en-|-Technical).
+
+You can fork the source code from Github. We recommend reviewing the post-build tasks before building KeeFox.
+
+The "Release" configuration and "ReleasePLGX" configuration are similar except:
+
+1. "Release" will produce a KeePassRPC.DLL file during a KeePassRPC post-build event (permits debugging)
+
+2. "ReleasePLGX" results in a KeePassRPC.PLGX file during a KeePassRPC post-build event
+
+3. "ReleasePLGX" packages the necessary files into an XPI file during a "Firefox addon" post-build event
+
+No other solution configurations are currently used.
+
+VS2010 does not reliably run post-build events for projects where it determines that no relevant code has changed. JavaScript, XUL, etc. does not appear to be relevant so to ensure your XPI package is actually updated you will need to re-build.
+
+The "Firefox addon" post-build task expects to find the command line version of ZipGenius 6 at "c:\Program Files (x86)\ZipGenius 6\zg.exe". You can modify the path, create a symlink, use an alternative command line zip utility or (if you're more interested in experimenting with KeePassRPC) just skip the XPI packaging step altogether.
