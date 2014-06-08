@@ -45,6 +45,11 @@ Compilation of the various utility applications are not covered in this guide. I
 
 ## Develop the KeeFox add-on
 
+1. Set up a testing Firefox profile
+2. Pull the latest source code from git into a local development folder
+3. For smaller scale development you'll probably happy just editing the relevant files with a text editor but if you want to use Visual Studio 2013 Express Web for Intellisense, syntax highlighting, etc. follow the instructions in the next strategy
+
+
 ## Building KeeFox
 
 KeeFox is built using Visual Studio 2010. Free versions or the MSBuild command line utility should work but are unlikely to be as easy to get started with as the paid version of Visual Studio. You should be able to use newer versions of Visual Studio but any pull requests you submit for inclusion in the main project must work with Visual Studio 2010.
