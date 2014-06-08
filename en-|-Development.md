@@ -1,5 +1,7 @@
 KeeFox is open source and we encourage interested developers to build and maybe even contribute to the project.
 
+**All parts of this page are currently under review and probably contain out of date information**
+
 Please feel free to add or improve any KeeFox features on a github fork. You can improve the chances of a pull request being accepted if you work on a feature that has a corresponding [issue](https://github.com/luckyrat/KeeFox/issues?sort=created&state=open). Look for something that interests you which is not already assigned to a developer but **is** assigned to a milestone (including "future"). Of course, it would be best to post a comment on the issue before getting started just in case someone else is already working on the feature you're interested in adding or improving.
 
 If you don't see an issue for the feature or bug fix you'd like to develop please just post a new one and we can discuss any implications or details before you get started.
@@ -7,6 +9,27 @@ If you don't see an issue for the feature or bug fix you'd like to develop pleas
 See also: [Github issue tracker](en-|-Github-Issue-Tracker)
 
 If you are interested in validating the existing source code then please feel free and just ask in the forums or on github if you need any help understanding any aspect of the code.
+
+## Overview
+
+To develop KeeFox you can choose from a variety of approaches and tools, depending upon what you want to achieve and your preferred development environment.
+
+The guide below assumes you are using a Windows 7+ environment but the majority of information applies across other platforms too.
+
+There are a handful of overall strategies to developing KeeFox, ranging from very basic file manipulation to complex compilation of a variety of programs. To get started, you need to decide which strategy to follow. The table below will help you to do this by providing guidance on the sorts of outcomes that you can achieve with each strategy. Strategies are listed from left to right in rough order of complexity so just find the strategy furtherest to the left that meets your needs.
+
+Once you know the strategy to follow, each section below will outline what you need to do for each strategy. In some cases, you'll have to follow links to more detailed information on other pages - this helps us avoid repeating ourselves several times on this one page.
+
+Use / Strategy | Make a small one-off change to the add-on | Develop the KeeFox add-on | Develop and package the KeeFox add-on | Develop and package the KeeFox add-on and KeePassRPC plugin
+--- | --- | --- | --- | ---
+Small scale experimentation | x | x | x | x
+Simple customisation for your personal preference or requirements | x | x | x | x
+Testing language translations | x | x | x | x
+Make a change that you want to be applied to each future KeeFox release |  | x | x | x
+Produce an addon XPI file for installation on extra test machines or Firefox profiles |  |  | x | x
+Make changes to the KeePassRPC plugin |  |  |  | x
+
+Compilation of the various utility applications are not covered in this guide. If you want to work with them, you'll need to dive into the KeeFox-Extras.sln but bear in mind these have not been re-built since Visual Studio 2010 (and I have no intention to rebuild them if it can be avoided since that would require going through the hassle of a fresh executable signing procedure).
 
 ## Building KeeFox
 
