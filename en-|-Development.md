@@ -31,6 +31,20 @@ Make changes to the KeePassRPC plugin |  |  |  | x
 
 Compilation of the various utility applications are not covered in this guide. If you want to work with them, you'll need to dive into the KeeFox-Extras.sln but bear in mind these have not been re-built since Visual Studio 2010 (and I have no intention to rebuild them if it can be avoided since that would require going through the hassle of a fresh executable signing procedure).
 
+## Make a small one-off change to the add-on
+
+* Download the KeeFox XPI file from https://addons.mozilla.org/en-US/firefox/addon/keefox/versions/
+    * right click and save as to force the download rather than install
+* Rename the file to KeeFox.zip
+* Extract the zip file
+* Apply your change
+* Bundle the files into a new KeeFox.zip file
+    * make sure it contains the individual files and folders, not just a single parent folder
+* Rename the file to KeeFox-modified.xpi
+* Drag and drop the new XPI file into Firefox to install it
+
+## Develop the KeeFox add-on
+
 ## Building KeeFox
 
 KeeFox is built using Visual Studio 2010. Free versions or the MSBuild command line utility should work but are unlikely to be as easy to get started with as the paid version of Visual Studio. You should be able to use newer versions of Visual Studio but any pull requests you submit for inclusion in the main project must work with Visual Studio 2010.
