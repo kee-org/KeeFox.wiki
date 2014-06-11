@@ -47,7 +47,7 @@ Compilation of the various utility applications are not covered in this guide. I
 
 1. Set up a testing Firefox profile
 2. Pull the latest source code from git into a local development folder
-3. For smaller scale development you'll probably happy just editing the relevant files with a text editor but if you want to use Visual Studio 2013 Express Web for Intellisense, syntax highlighting, etc. follow the instructions in the next strategy
+3. For smaller scale development you'll probably be happy just editing the relevant files with a text editor but if you want to use Visual Studio 2013 Express Web for Intellisense, syntax highlighting, etc. follow steps 3-7 in the "Develop and package the KeeFox add-on" strategy below.
 
 ## Develop and package the KeeFox add-on
 
@@ -92,7 +92,63 @@ Compilation of the various utility applications are not covered in this guide. I
 	    <StartAction>Program</StartAction>
 	    <StartArguments>-P "Test User" -purgecaches --no-remote</StartArguments>
 	  </PropertyGroup>
+          <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Nightly|AnyCPU'">
+            <StartProgram>C:\Program Files %28x86%29\Nightly\firefox.exe</StartProgram>
+            <StartArguments>-P "Test User" -purgecaches --no-remote</StartArguments>
+            <StartAction>Program</StartAction>
+          </PropertyGroup>
 	</Project>
+
+## Develop and package the KeeFox add-on and KeePassRPC plugin
+
+1. Pull the latest source code from git into a local development folder
+2. Install Visual Studio 2013 Express Desktop (update 2+)
+3. Either...
+    1. create a symlink from C:\Program Files (x86)\KeePass Password Safe DEV\KeePass.exe to your KeePass.exe location
+    2. update the project reference, post-build script and csproj.user config to point to your KeePass.exe location
+4. Create a subfolder called "deps" inside the Firefox addon\KeeFox folder
+5. Ensure you've done steps 5-9 in the section above (Develop and package the KeeFox add-on)
+6. Create a "KeePassRPC\KeePassRPC.csproj.user" file in the same directory as the "KeePassRPC\KeePassRPC.csproj" file
+    1. This allows Visual Studio to automatically take the appropriate action when you ask it to debug KeePassRPC using KeePass.
+    2. The example below is complete but you may want to tweak the command line settings if they don't suit your environment.
+7. Open "KeePassRPC\KeePassRPC.csproj" in Visual Studio 2013 Express Desktop
+8. Press debug (run) while in "Debug" mode to launch KeePass using your KeePassRPC plugin build.
+    1. You can run in ReleasePLGX configuration too but it's rarely useful since the debugger is unable to step into any of the dynamically compiled code.
+9. A complete packaging operation to generate a new "XPIs\current.xpi" file is:
+    1. Ensure the utility executables are in the "Firefox addon\KeeFox\deps" folder
+    2. Build KeePassRPC in the "ReleasePLGX" configuration
+    3. Build KeeFox in the "XPI" configuration
+
+### "KeePassRPC\KeePassRPC.csproj.user" sample
+    <?xml version="1.0" encoding="utf-8"?>
+    <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+      <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+        <StartArguments>-debug -KeePassRPCPort:12540 -KeePassRPCWebSocketPort:12547 -KPRPCDebug="c:\temp\kprpcLog.txt"</StartArguments>
+        <StartAction>Program</StartAction>
+        <StartProgram>C:\Program Files (x86)\KeePass Password Safe 2 DEV\KeePass.exe</StartProgram>
+      </PropertyGroup>
+      <PropertyGroup>
+        <PublishUrlHistory>
+        </PublishUrlHistory>
+        <InstallUrlHistory>
+        </InstallUrlHistory>
+        <SupportUrlHistory>
+        </SupportUrlHistory>
+        <UpdateUrlHistory>
+        </UpdateUrlHistory>
+        <BootstrapperUrlHistory>
+        </BootstrapperUrlHistory>
+        <FallbackCulture>en-US</FallbackCulture>
+        <VerifyUploadedFiles>false</VerifyUploadedFiles>
+        <ProjectView>ProjectFiles</ProjectView>
+        <ErrorReportUrlHistory />
+      </PropertyGroup>
+      <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'ReleasePLGX|AnyCPU' ">
+        <StartProgram>C:\Program Files (x86)\KeePass Password Safe 2 DEV\KeePass.exe</StartProgram>
+        <StartAction>Program</StartAction>
+        <StartArguments>-KeePassRPCWebSocketPort:7438</StartArguments>
+      </PropertyGroup>
+    </Project>
 
 ## Hacking on the Firefox/Thunderbird Addon without Packaging
 
