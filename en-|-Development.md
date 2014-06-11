@@ -1,7 +1,5 @@
 KeeFox is open source and we encourage interested developers to build and maybe even contribute to the project.
 
-**All parts of this page are currently under review and probably contain out of date information**
-
 Please feel free to add or improve any KeeFox features on a github fork. You can improve the chances of a pull request being accepted if you work on a feature that has a corresponding [issue](https://github.com/luckyrat/KeeFox/issues?sort=created&state=open). Look for something that interests you which is not already assigned to a developer but **is** assigned to a milestone (including "future"). Of course, it would be best to post a comment on the issue before getting started just in case someone else is already working on the feature you're interested in adding or improving.
 
 If you don't see an issue for the feature or bug fix you'd like to develop please just post a new one and we can discuss any implications or details before you get started.
@@ -18,7 +16,7 @@ The guide below assumes you are using a Windows 7+ environment but the majority 
 
 There are a handful of overall strategies to developing KeeFox, ranging from very basic file manipulation to complex compilation of a variety of programs. To get started, you need to decide which strategy to follow. The table below will help you to do this by providing guidance on the sorts of outcomes that you can achieve with each strategy. Strategies are listed from left to right in rough order of complexity so just find the strategy furtherest to the left that meets your needs.
 
-Once you know the strategy to follow, each section below will outline what you need to do for each strategy. In some cases, you'll have to follow links to more detailed information on other pages - this helps us avoid repeating ourselves several times on this one page.
+Once you know the strategy to follow, each section below will outline what you need to do.
 
 Use / Strategy | Make a small one-off change to the add-on | Develop the KeeFox add-on | Develop and package the KeeFox add-on | Develop and package the KeeFox add-on and KeePassRPC plugin
 --- | --- | --- | --- | ---
@@ -101,20 +99,19 @@ Compilation of the various utility applications are not covered in this guide. I
 
 ## Develop and package the KeeFox add-on and KeePassRPC plugin
 
-1. Pull the latest source code from git into a local development folder
+1. Ensure you've done steps 1-9 in the section above (Develop and package the KeeFox add-on)
 2. Install Visual Studio 2013 Express Desktop (update 2+)
 3. Either...
     1. create a symlink from C:\Program Files (x86)\KeePass Password Safe DEV\KeePass.exe to your KeePass.exe location
     2. update the project reference, post-build script and csproj.user config to point to your KeePass.exe location
 4. Create a subfolder called "deps" inside the Firefox addon\KeeFox folder
-5. Ensure you've done steps 5-9 in the section above (Develop and package the KeeFox add-on)
-6. Create a "KeePassRPC\KeePassRPC.csproj.user" file in the same directory as the "KeePassRPC\KeePassRPC.csproj" file
+5. Create a "KeePassRPC\KeePassRPC.csproj.user" file in the same directory as the "KeePassRPC\KeePassRPC.csproj" file
     1. This allows Visual Studio to automatically take the appropriate action when you ask it to debug KeePassRPC using KeePass.
     2. The example below is complete but you may want to tweak the command line settings if they don't suit your environment.
-7. Open "KeePassRPC\KeePassRPC.csproj" in Visual Studio 2013 Express Desktop
-8. Press debug (run) while in "Debug" mode to launch KeePass using your KeePassRPC plugin build.
+6. Open "KeePassRPC\KeePassRPC.csproj" in Visual Studio 2013 Express Desktop
+7. Press debug (run) while in "Debug" mode to launch KeePass using your KeePassRPC plugin build.
     1. You can run in ReleasePLGX configuration too but it's rarely useful since the debugger is unable to step into any of the dynamically compiled code.
-9. A complete packaging operation to generate a new "XPIs\current.xpi" file is:
+8. A complete packaging operation to generate a new "XPIs\current.xpi" file is:
     1. Ensure the utility executables are in the "Firefox addon\KeeFox\deps" folder
     2. Build KeePassRPC in the "ReleasePLGX" configuration
     3. Build KeeFox in the "XPI" configuration
@@ -150,22 +147,22 @@ Compilation of the various utility applications are not covered in this guide. I
       </PropertyGroup>
     </Project>
 
-## Hacking on the Firefox/Thunderbird Addon without Packaging
+## Set up a testing Firefox profile
 
-If you are going to work on the Firefox/Thunderbird Addon portion of the code, here is the setup. (If you are working in Thunderbird, just substitute Thunderbird wherever it says Firefox)
+NB: If you are working in Thunderbird, just substitute Thunderbird wherever it says Firefox.
 
 1. Create a new profile in Firefox. For all the gory details, click [here](https://developer.mozilla.org/en-US/docs/Setting_up_extension_development_environment). For the essential steps, read on.
     a. From a command prompt or Run (WIN+R in windows, ALT+F2 in linux), run ```firefox -P -no-remote```. 
     b. In the dialog that opens, click the __Create Profile...__ button.
-    c. Click __Next__, then enter 'keefoxdev' as the new profile name and then click __Finish__.
+    c. Click __Next__, then enter 'Test User' as the new profile name and then click __Finish__.
     d. Click __Exit__ to close the Profile Manager. We don't actually want to start Firefox yet.
 2. Create a proxy file to point to your dev directory.
     a. Browse to the extension directory of the profile that you just created ([need help finding it?](http://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_finding-your-profile-without-opening-firefox))
     b. If the folder 'extensions' does not exist, create it.
-    c. Create a new file named ```keefox@chris.tomlinson``` (name HAS to match id in install.rdf). Set the contents of the file are the full path to the KeeFox addon source code directory (ex. ```C:\dev\KeeFox\Firefox addon\KeeFox```).
-3. Start Firefox using your new profile. ```firefox -P keefoxdev -no-remote``` (-no-remote lets you open your profile in a new process so you can have multiple instances of FireFox running at once)
-4. It should open with a Install Add-on tab asking you 'Allow this installation'. If you don't see this, you probably spelled something wrong and will have to create the proxy file again (it gets deleted automatically).
-5. Restart Firefox and get hacking. (You will have to restart Firefox every time you make changes - there are some add-ons available to make this easier)
+    c. Create a new file named ```keefox@chris.tomlinson``` (name HAS to match id in install.rdf). Set the contents of the file to the full path to the KeeFox addon source code directory (ex. ```C:\dev\KeeFox\Firefox addon\KeeFox```).
+3. Start Firefox using your new profile. ```firefox -P "Test User" -no-remote``` (-no-remote lets you open your profile in a new process so you can have multiple instances of FireFox running at once)
+4. It should open with a Install Add-on tab asking you 'Allow this installation'. If you don't see this, you probably spelt something wrong and will have to create the proxy file again (it gets deleted automatically).
+5. Restart Firefox and get hacking. (You will have to restart Firefox every time you make changes)
 
 ## Version numbering
 
