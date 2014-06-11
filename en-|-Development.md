@@ -43,13 +43,13 @@ Compilation of the various utility applications are not covered in this guide. I
 
 ## Develop the KeeFox add-on
 
-1. Set up a testing Firefox profile
+1. [[Set up a testing Firefox profile|https://github.com/luckyrat/KeeFox/wiki/en-%7C-Development#set-up-a-testing-firefox-profile]]
 2. Pull the latest source code from git into a local development folder
 3. For smaller scale development you'll probably be happy just editing the relevant files with a text editor but if you want to use Visual Studio 2013 Express Web for Intellisense, syntax highlighting, etc. follow steps 3-7 in the "Develop and package the KeeFox add-on" strategy below.
 
 ## Develop and package the KeeFox add-on
 
-1. Set up a testing Firefox profile
+1. [[Set up a testing Firefox profile|https://github.com/luckyrat/KeeFox/wiki/en-%7C-Development#set-up-a-testing-firefox-profile]]
 2. Pull the latest source code from git into a local development folder
 3. Install Visual Studio 2013 Express Web (update 2+)
 4. Actually it is possible to package the XPI without the aid of Visual Studio but taking the time to install and use it now could be beneficial because:
