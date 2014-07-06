@@ -1,4 +1,4 @@
-# Using KeeFox with a portable Firefox amd KeePass
+# Using KeeFox with portable Firefox and KeePass
 
 **Note: This guide assumes you are using KeeFox 1.4.3 or higher.**
 
