@@ -4,6 +4,8 @@ Then follow the step by step instructions to setup KeeFox and learn how to use i
 
 The introductory tutorial for new users can be found at http://tutorial.keefox.org/part1
 
+Advanced users may want to learn how to add KeeFox to their existing portable apps solution: [Portable KeeFox](en | Portable-KeeFox)
+
 ## Downloading
 
 The current stable version of KeeFox can be downloaded from here: https://addons.mozilla.org/en-US/firefox/addon/keefox/
