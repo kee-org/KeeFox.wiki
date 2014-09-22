@@ -9,3 +9,5 @@ KeeFox will not log your usernames, passwords or other form-based data but the U
 To enable logging, go to the "Logging" tab in the KeeFox options dialog.
 
 See also: [Sensitive logging](en-|-Options-|-Logging-|-Sensitive)
+
+And for KeePassRPC logging and debugging: https://github.com/luckyrat/KeeFox/wiki/en-%7C-Troubleshooting#debug-the-problem
