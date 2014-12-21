@@ -29,6 +29,12 @@ Make changes to the KeePassRPC plugin |  |  |  | x
 
 Compilation of the various utility applications are not covered in this guide. If you want to work with them, you'll need to dive into the KeeFox-Extras.sln but bear in mind these have not been re-built since Visual Studio 2010 (and I have no intention to rebuild them if it can be avoided since that would require going through the hassle of a fresh executable signing procedure).
 
+## Visual Studio versions
+
+For minor development work, mainly that focussed on Javascript/HTML/XUL modiifcations, you should not need Visual Studio at all. For other work you should use Visual Studio 2013. The projects are designed for use with the free Express versions although the new community free edition might also work (and I anticipate migrating the projects to that edition eventually in order to simplify the build process to a single Visual Studio instance).
+
+Visual Studio 2010 users should see the dedicated section below.
+
 ## Make a small one-off change to the add-on
 
 * Download the KeeFox XPI file from https://addons.mozilla.org/en-US/firefox/addon/keefox/versions/
@@ -43,8 +49,10 @@ Compilation of the various utility applications are not covered in this guide. I
 
 ## Develop the KeeFox add-on
 
+-> Unsure what git is or want to avoid using it for the time being? For minor changes, experimentation and debugging you could follow the steps in [[Make a small one-off change to the add-on|https://github.com/luckyrat/KeeFox/wiki/en-%7C-Development#make-a-small-one-off-change-to-the-add-on]] or work with a hybrid setup using a proxy file and the extracted contents of the official XPI. Bear in mind that following the full git-based approach below will make it easier for you to get your changes incorporated into the main addon so you might save time in the long run by following this approach.
+
 1. [[Set up a testing Firefox profile|https://github.com/luckyrat/KeeFox/wiki/en-%7C-Development#set-up-a-testing-firefox-profile]]
-2. Pull the latest source code from git into a local development folder
+2. Pull the latest source code from git into a local development folder (and make sure the add-on proxy file created in step 1 points to the correct folder)
 3. For smaller scale development you'll probably be happy just editing the relevant files with a text editor but if you want to use Visual Studio 2013 Express Web for Intellisense, syntax highlighting, etc. follow steps 3-7 in the "Develop and package the KeeFox add-on" strategy below.
 
 ## Develop and package the KeeFox add-on
