@@ -157,6 +157,8 @@ Visual Studio 2010 users should see the dedicated section below.
 
 ## Set up a testing Firefox profile
 
+An easier but slightly less flexible approach is described in [[Debug/develop with Firefox developer edititon|https://github.com/luckyrat/KeeFox/wiki/en-%7C-Development#debug-develop-with-firefox-developer-edititon]]
+
 NB: If you are working in Thunderbird, just substitute Thunderbird wherever it says Firefox.
 
 1. Create a new profile in Firefox. For all the gory details, click [here](https://developer.mozilla.org/en-US/docs/Setting_up_extension_development_environment). For the essential steps, read on.
@@ -165,12 +167,22 @@ NB: If you are working in Thunderbird, just substitute Thunderbird wherever it s
     c. Click __Next__, then enter 'Test User' as the new profile name and then click __Finish__.
     d. Click __Exit__ to close the Profile Manager. We don't actually want to start Firefox yet.
 2. Create a proxy file to point to your dev directory.
-    a. Browse to the extension directory of the profile that you just created ([need help finding it?](http://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_finding-your-profile-without-opening-firefox))
+    a. Browse to the extensions directory of the profile that you just created ([need help finding it?](http://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_finding-your-profile-without-opening-firefox))
     b. If the folder 'extensions' does not exist, create it.
-    c. Create a new file named ```keefox@chris.tomlinson``` (name HAS to match id in install.rdf). Set the contents of the file to the full path to the KeeFox addon source code directory (ex. ```C:\dev\KeeFox\Firefox addon\KeeFox```).
+    c. Create a new file named ```keefox@chris.tomlinson``` (name HAS to match id in install.rdf). Set the contents of the file to the full path to the KeeFox addon source code directory (e.g. ```C:\dev\KeeFox\Firefox addon\KeeFox```).
 3. Start Firefox using your new profile. ```firefox -P "Test User" -no-remote``` (-no-remote lets you open your profile in a new process so you can have multiple instances of FireFox running at once)
 4. It should open with a Install Add-on tab asking you 'Allow this installation'. If you don't see this, you probably spelt something wrong and will have to create the proxy file again (it gets deleted automatically).
 5. Restart Firefox and get hacking. (You will have to restart Firefox every time you make changes)
+
+## Debug/develop with Firefox developer edititon
+
+1. Install the developer edition (previously known as Aurora)
+2. Create a proxy file to point to your dev directory.
+    a. Browse to the extensions directory of the dev-edition-default profile that you just created ([need help finding it?](http://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#w_finding-your-profile-without-opening-firefox))
+    b. Create a new file named ```keefox@chris.tomlinson```. Set the contents of the file to the full path to the KeeFox addon source code directory (e.g. ```C:\dev\KeeFox\Firefox addon\KeeFox```).
+3. Start Firefox developer edition. It should open with a Install Add-on tab asking you 'Allow this installation'. If you don't see this, you probably spelt something wrong and will have to create the proxy file again (it gets deleted automatically).
+4. Restart Firefox and get hacking. (You will have to restart Firefox every time you make changes).
+5. For quick experimentation, use the built-in Browser toolbox which you can find in the developer tools menu on the toolbar.
 
 ## Version numbering
 
