@@ -17,7 +17,7 @@ If the setup page doesn't work for some reason, any error message displayed on t
 
 ## KeeFox toolbar button says "Launch KeePass"
 
-KeeFox thinks that the basic setup steps have been completed but occasionally it will be unable to detect a problem with an upgrade from an earlier version of KeeFox. So the first thing to do is check that the version of KeePassRPC is correct in the "Plugins..." dialog in the KeePass "Tools" menu. If in doubt, try the appropriate "chrome://...upgrade=1" links in the above section and re-run the setup process (on Windows) or follow the manual instructions (on non-Windows operating systems).
+KeeFox thinks that the basic setup steps have been completed but occasionally it will be unable to detect a problem with an upgrade from an earlier version of KeeFox. So the first thing to do is check that the KeePassRPC plugin is actually installed in KeePass > Tools menu > Plugins. Secondly, check that the version of KeePassRPC is correct in the Plugins dialog. If in doubt, try the appropriate "chrome://...upgrade=1" links in the above section and re-run the setup process (on Windows) or follow the [manual instructions](https://github.com/luckyrat/KeeFox/wiki/en-|-Getting-started#manual-installation).
 
 There could be other problems preventing communication between Firefox and KeePass. Some common things to look at include:
 * Other security software such as anti-virus or firewall (KeeFox communicates on TCP port 12536 and 12546 by default).
