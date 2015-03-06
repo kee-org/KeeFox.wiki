@@ -22,6 +22,18 @@ Currently passwords must be manually setup in KeePass
 
 Start Thunderbird. (You will want to restart Thunderbird if you just did the initial setup above.) When Thunderbird starts, it should show a dialog box requesting the password for each account. Any matching passwords will be listed to choose from or there will be a message explaining that there were no matching passwords or KeePass is not open. Select the entry that you want to use and the password will automatically be entered.
 
+## URL Matching
+
+By default, KeeFox will just match the host name. However it is possible to use the "Require More Accurate URL Matching" on the URL sub-tab of the KeeFox tab when editing an entry. KeeFox uses the following URL schemes based on the account type:
+
+* `imap://example.com` for imap accounts
+* `pop3://example.com` for pop3 accounts
+* `smtp://example.com` for smtp accounts
+* `nntp://example.com` for newsgroups
+* `mail://example.com` is a catch-all for anything that does not have a one of the above protocols.
+
+__Note:__ The host (i.e. `example.com`) is the name of the server in your Thunderbird account setup. It may not be the same as the host in your email address.
+
 ## More Help
 
 Search for known [issues](https://github.com/luckyrat/KeeFox/issues).
