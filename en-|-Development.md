@@ -116,7 +116,7 @@ Visual Studio 2010 users should see the dedicated section below.
 5. Create a "KeePassRPC\KeePassRPC.csproj.user" file in the same directory as the "KeePassRPC\KeePassRPC.csproj" file
     1. This allows Visual Studio to automatically take the appropriate action when you ask it to debug KeePassRPC using KeePass.
     2. The example below is complete but you may want to tweak the command line settings if they don't suit your environment.
-6. Open "KeePassRPC\KeePassRPC.csproj" in Visual Studio 2013 Express Desktop
+6. Open "KeePassRPC\KeePassRPC.csproj" in Visual Studio 2013 Express Desktop (with elevated privileges since it needs to copy files in to C:\Program Files (x86)\KeePass Password Safe DEV\plugins)
 7. Press debug (run) while in "Debug" mode to launch KeePass using your KeePassRPC plugin build.
     1. You can run in ReleasePLGX configuration too but it's rarely useful since the debugger is unable to step into any of the dynamically compiled code.
 8. A complete packaging operation to generate a new "XPIs\current.xpi" file is:
