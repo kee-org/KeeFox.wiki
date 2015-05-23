@@ -34,6 +34,8 @@ Usage data is collected immediately and depending on the type of data, sent eith
 1. At a regular interval in batches small enough to prevent any impact on your system
 2. The next time the system information is sent following a browser restart
 
+Technical users can review the [relevant source code](https://github.com/luckyrat/KeeFox/blob/master/Firefox%20addon/KeeFox/modules/metrics.js) to verify the information on this page.
+
 ## Controlling data collection
 
 You can disable most of the data collection by deselecting the relevant option on the Advanced tab of KeeFox Options.
