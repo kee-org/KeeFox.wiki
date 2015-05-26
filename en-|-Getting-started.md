@@ -72,8 +72,12 @@ Firstly, the KeeFox Firefox add-on needs to be installed. This should be done in
 
 You also need to install KeePass Password Safe 2. Again, follow standard installation procedures for an application and refer to http://keepass.info if you get stuck at this stage.
 
-You need to then place the KeePassRPC.plgx file into a subfolder of the KeePass installation location called "plugins". This file can be found in the Firefox extension package in the deps folder. A Firefox .xpi is just a zip folder so it might be easiest to just rename the file and browse the contents of the XPI to find the plgx file but you could alternatively choose to find the file in the extracted version of the extension in your Firefox profile directory.
+You need to then place the KeePassRPC.plgx file into a subfolder of the KeePass installation location called "plugins". It is important that you use the exact KeePassRPC.plgx file that is included with the version of KeeFox you have installed into Firefox. This file can be found in a couple of places:
+
+* Inside the Firefox extension ".xpi" package.
+    * A Firefox .xpi is just a zip folder so you can just rename the file ending to ".zip" and browse the contents of the zip file to find the plgx file inside the "deps" folder.
+* Inside the extracted version of the extension in your Firefox profile directory (once the KeeFox add-on has been installed into Firefox).
+    * First, find your profile directory - the easiest way is to load "about:support" (or click on "help" / "Troubleshooting Information" in the Firefox main menu) and click the button next to "Profile Folder" in the "Application Basics" section of that page.
+    * Inside your profile directory navigate to "extensions", then "keefox@chris.tomlinson" and then "deps"
 
 The final step is to make sure that KeeFox knows where to find KeePass. There are text boxes in the "KeePass" tab of the KeeFox options dialog in Firefox where you can enter these details manually but if you have installed KeePass using the standard setup file you should find that KeeFox automatically detects the correct location when Firefox is restarted.
-
-
