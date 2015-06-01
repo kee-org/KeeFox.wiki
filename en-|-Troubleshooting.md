@@ -21,6 +21,8 @@ KeeFox thinks that the basic setup steps have been completed but occasionally it
 
 There could be other problems preventing communication between Firefox and KeePass. Some common things to look at include:
 * Other security software such as anti-virus or firewall (KeeFox communicates on TCP port 12536 and 12546 by default).
+    * Sophos Anti-virus is an example of a consistently badly behaved piece of software in this regard.
+    * Try white-listing 127.0.0.1 and localhost in your security software settings (ask them for help if you're not sure how to do this).
 * Other Firefox add-ons, KeePass plugins or ad blockers. A small list of examples that are known to cause problems:
     * RequestPolicy - This CSRF protection add-on has a bug that causes it to think that the connection from KeeFox to KeePass is a cross-site request that should be blocked. Until the RequestPolicy devs resolve the problem, it's easy to workaround by adding a rule to always allow traffic to 127.0.0.1:12546
     * FoxyProxy (and maybe other proxy add-ons) - When this addon is configured to proxy all Firefox traffic through a specific proxy server, KeeFox connections to KeePass will also be affected. It should be possible to [configure FoxyProxy rules to avoid this but that's beyond the scope of this manual](https://discussions.zoho.com/keefox/topic/firefox-28-keefox-1-3-1-keepass-2-25-keefox-cannot-communicate-with-keepass-25-3-2014#71684000000482005). Alternatively, other proxy add-ons may allow all remote traffic to go through a remote proxy while leaving the local traffic untouched.
