@@ -55,7 +55,7 @@ At the moment less than 2% of KeeFox downloads result in a new user the next day
 I've focussed on these three improvements initially:
 
 1. A notification directing the user to the getting started tutorial will appear shortly after initial installation (provided they have not already made some progress in the tutorial by that point)
-1. The tutorial itself will be improved to take advantage of basic setup data supplied from KeeFox (so we can tell the user what setup steps need completing rather than just offering a long list of everything that might need to be done) [this should be implemented within a few weeks]
+1. The tutorial itself will be improved to take advantage of basic setup data supplied from KeeFox (so we can tell the user what setup steps need completing rather than just offering a long list of everything that might need to be done) [Visting the getting started tutorial while running KeeFox 1.5 will now reveal the beta of the new version of the tutorial. A few more details will be refined and screenshots added over the next few weeks but any initial feedback is welcome via the support forum or a github issue]
 1. Users that uninstall or disable KeeFox will be given an opportunity to offer feedback about why they are doing so and everyone that submits feedback will be offered a customised suggestion of what they could do to get KeeFox to work better for them if they choose to re-install
 
 Future development is likely to centre around any way to offer assistance before it gets to the point where someone has decided to click uninstall but we need to gather feedback from this initial work before we can offer a high-enough quality experience.
