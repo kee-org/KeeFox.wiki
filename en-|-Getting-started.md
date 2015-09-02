@@ -8,13 +8,15 @@ Advanced users may want to learn how to add KeeFox to their existing portable ap
 
 ## Downloading
 
-The current stable version of KeeFox can be downloaded from here: https://addons.mozilla.org/en-US/firefox/addon/keefox/
+The current stable version of KeeFox can be downloaded from https://addons.mozilla.org/en-US/firefox/addon/keefox/
 
 Beta versions are available at https://addons.mozilla.org/en-US/firefox/addon/keefox/versions
 
-Development snapshots (pre-beta) are sometimes available from here: http://keefox.org/download/experimental-version
+Development snapshots (pre-beta) are sometimes available from https://github.com/luckyrat/KeeFox/releases
 
 Please note that the development snapshot / experimental version has only been tested on a single development machine and may not install and/or run as expected. Do not use it in a production environment.
+
+Since Firefox 41, it is no longer possible to install development snapshots unless you use the Developer Edition and disable extension signing checks as explained in https://wiki.mozilla.org/Addons/Extension_Signing. Installing the beta version via https://addons.mozilla.org/en-US/firefox/addon/keefox/versions should be fine.
 
 ## Installing
 
@@ -43,15 +45,15 @@ Please see the page on the KeeFox website regarding data [migration](http://keef
 
 Installing the KeeFox add-on through the official [Firefox addons](https://addons.mozilla.org/en-US/firefox/addon/keefox/) site is usually the easiest way to get KeeFox installed but if you need to refer to the system requirements...
 
-Either Firefox 17.0 or higher
+Either Firefox 29.0 or higher
 
-Or Thunderbird 17.0 or higher
+Or Thunderbird 29.0 or higher
 
-**Some new features require Firefox 29 or higher so be careful if you are using an earlier version - some instructions and discussions will assume that you are running at least KeeFox 1.4.0 in Firefox 29 or higher.**
-
-### Windows XP or higher
+### Windows Vista or higher
 * KeePass 2.15 or higher
 * Microsoft .NET 2.0 or higher
+
+Windows XP is no longer officially supported; it might still work but we **strongly** recommend upgrading since it is no longer possible to secure your password data on top of that insecure operating system.
 
 ### Linux
 * KeePass 2.19 or higher
