@@ -29,6 +29,8 @@ Make changes to the KeePassRPC plugin |  |  |  | x
 
 Compilation of the various utility applications are not covered in this guide. If you want to work with them, you'll need to dive into the KeeFox-Extras.sln but bear in mind these have not been re-built since Visual Studio 2010 (and I have no intention to rebuild them if it can be avoided since that would require going through the hassle of a fresh executable signing procedure).
 
+**Since Firefox 41, it is no longer possible to develop the KeeFox addon unless you use the Developer Edition and disable extension signing checks as explained in https://wiki.mozilla.org/Addons/Extension_Signing**
+
 ## Visual Studio versions
 
 For minor development work, mainly that focussed on Javascript/HTML/XUL modiifcations, you should not need Visual Studio at all. For other work you should use Visual Studio 2013. The projects are designed for use with the free Express versions although the new community free edition might also work (and I anticipate migrating the projects to that edition eventually in order to simplify the build process to a single Visual Studio instance).
