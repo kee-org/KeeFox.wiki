@@ -1,3 +1,5 @@
+**We strongly recommend that you upgrade from KeeFox 1.1 or earlier to no higher than KeeFox 1.4.x. Upgrading directly to KeeFox 1.5 or higher from KeeFox 1.1 will result in some of your settings being deleted. Please upgrade to KeeFox 1.4.x first, open and use all of your databases and then upgrade to KeeFox 1.5 or higher. (Keep backups too!)**
+
 One of the improvements in KeeFox 1.2 is a change to the way that the KeePassRPC plugin stores information about the web pages that KeeFox fills in for you.
 
 When first accessing a KeePass database after KeeFox 1.2 has been installed, your database will be upgraded to work with KeeFox 1.2 and higher.
