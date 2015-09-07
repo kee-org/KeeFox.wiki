@@ -4,6 +4,6 @@ You can open more than one database at the same time in KeePass. Each database o
 
 When you have more than one database open, KeeFox will search for passwords and list login entries from all databases (unless you have changed the relevant "Finding entries" options).
 
-KeeFox will save passwords to whichever database is currently "active" in KeePass (i.e. the database whose tab is currently selected in the main KeePass window). A drop down triangle next to the "save" buttons allow you to choose save to a different database.
+You can control which database KeeFox saves new passwords to when the "Save password" panel is displayed.
 
 You can tell KeeFox which database you want to open first when launching KeePass - just look in the Options/Advanced panel.
