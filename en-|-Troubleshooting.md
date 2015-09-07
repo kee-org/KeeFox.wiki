@@ -1,4 +1,28 @@
-Try the getting started tutorial first: http://tutorial.keefox.org/part1 - check the help at the bottom of that page because it contains some basic troubleshooting advice that is not repeated here.
+**Users of KeeFox 1.4.x or lower should try the KeeFox 1.5 beta available at the top of the [list of all versions](https://addons.mozilla.org/en-US/firefox/addon/keefox/versions/). Much of the advice below will apply to earlier versions of KeeFox, including the "current" v1.4 release offered by Mozilla but versions earlier than 1.5 have not been tested against the latest Firefox version (and are known to be broken with the [multi-process Firefox feature](http://keefox.org/news/detail/2015/06/02/multi-what) that is gradually working its way through the Firefox testing channel).**
+
+Complete the getting started tutorial first if you can: http://tutorial.keefox.org
+
+Pay special attention to any troubleshooting advice displayed at the top of the page. At the very least it should give you a clue about the type of problem that is preventing KeeFox from behaving the way you expect.
+
+Once the basics are working, reading the contents of the tutorial will ensure you're up-to-date with the basic features of KeeFox version 1.5 (it has been significantly improved in 2015).
+
+## Contents
+
+- [KeeFox toolbar button says "Install KeeFox"](#keefox-toolbar-button-says-install-keefox)
+- [KeeFox toolbar button says "Launch KeePass"](#keefox-toolbar-button-says-launch-keepass)
+- [I have to enter a password every time I load KeeFox](#i-have-to-enter-a-password-every-time-i-load-keefox)
+  - [KeePassRPC Authorisation](#keepassrpc-authorisation)
+  - [Firefox/Thunderbird master password](#firefoxthunderbird-master-password)
+  - [Other password dialogs](#other-password-dialogs)
+- [KeePassRPC is already listening for connections](#keepassrpc-is-already-listening-for-connections)
+- [Troubleshooting tips when a particular website does not get its login form filled in automatically:](#troubleshooting-tips-when-a-particular-website-does-not-get-its-login-form-filled-in-automatically)
+- [KeeFox asks me to save a password for a site that already has a password entry](#keefox-asks-me-to-save-a-password-for-a-site-that-already-has-a-password-entry)
+- [KeePass tells me that the plugin could not be loaded](#keepass-tells-me-that-the-plugin-could-not-be-loaded)
+  - [Windows users](#windows-users)
+  - [Linux and Mac users](#linux-and-mac-users)
+- [Debug the problem](#debug-the-problem)
+- [Certificate problems](#certificate-problems)
+- [KeePassRPC plugin does not load (no error message is displayed)](#keepassrpc-plugin-does-not-load-no-error-message-is-displayed)
 
 ## KeeFox toolbar button says "Install KeeFox"
 
@@ -67,19 +91,7 @@ It's probably unnecessary to mention the KeePass master key dialog but let's cov
 
 If you're asked for any other passwords, they will be from websites you visit or other browser add-ons. Look for any websites that are set to load every time you start Firefox and try disabling other add-ons if you can't pin down the cause.
 
-### Certificate problems
-
-**This section only applies to KeeFox < 1.3:** If you have tried all the basic troubleshooting tips and still can't get KeeFox to see that KeePass is running, your Windows certificate store may require some maintenance. This seems to happen most frequently when moving accounts between computers or reinstalling windows.
-
-The KeePassRPC plugin that KeeFox uses to communicate with KeePass automatically generates a security certificate which it uses to encrypt the communication between KeePass and KeeFox. If this certificate becomes invalid for any reason or does not match what KeePassRPC and KeeFox are expecting you will need to delete the certificate and reinstall KeeFox (so that it creates a new one).
-
-Type "mmc.exe certmgr.msc" into the Windows 7 start menu (http://msdn.microsoft.com/en-us/library/ms788967.aspx has more detailed instructions). Then select the "Personal" group and the "Certificates" subgroup. In the main panel you need to delete the "KeePassRPC certificate for xyz" (where xyz is related to your computer name). Now reinstall KeeFox and go through the setup process to reestablish the secure connection to KeePass.
-
-Further tips can be found by searching in the forum http://keefox.org/help/forum (and feel free to post your own tips here).
-
 ## KeePassRPC is already listening for connections
-
-**KeeFox < 1.3:** This error message is new in KeeFox 1.3 but the same problem could occur in earlier versions - the only symptom is that the KeePassRPC plugin does not load - see the section below for ways to debug the problem to verify if it is related to the issues that cause this error message to appear in KeeFox 1.3 and above.
 
 If you see this error message when you start KeePass, KeeFox will be unable to connect to KeePass to access your passwords.
 
@@ -93,15 +105,17 @@ To help diagnose the cause of the error, you may want to use the Windows 7 resou
 
 If you need to run more than one instance of KeePass (such as for multiple users on the same machine), you'll need to configure each pair of KeePass and Firefox to [use a different port](en-|-Options-|-KPRPC-Port).
 
+**KeeFox < 1.3:** This error message is new in KeeFox 1.3 but the same problem could occur in earlier versions - the only symptom is that the KeePassRPC plugin does not load - see the section below for ways to debug the problem to verify if it is related to the issues that cause this error message to appear in KeeFox 1.3 and above.
+
 ## Troubleshooting tips when a particular website does not get its login form filled in automatically:
 
-1. Check that your KeePass entry is configured correctly. If in doubt, it is often easiest to log in to the site manually and save the password as a new entry.
+1. Check that your KeePass entry is configured correctly. If in doubt, it is often easiest to log in to the site manually and get KeeFox to update the password or even save the password as a new entry.
 
 2. Some websites use JavaScript to prevent automated form fillers from submitting your password to them. In some cases they provide an accessible alternative login page (they are required to do so by law in most countries). If you find this alternative login page you may be able to tell KeeFox to submit to the login form on that page rather than the usual JavaScript login form. Try disabling JavaScript or try submitting incorrect data to the form in order to reveal the URL of the accessible login form.
 
-3. If all else fails, you should learn how to use the KeePass auto-type feature. This simulates the typing of keys on your keyboard so with appropriate use of tabs, spaces and other characters you may be able to submit a login through that method. 
+3. If you can't get the automatic behaviour to work, you can always use the "copy username/password" feature available on each login in the KeeFox panel (**requires KeeFox 1.5+**).
 
-Manual copy and paste or drag and drop from KeePass is always possible for the few extreme cases.
+4. If all else fails, you should learn how to use the KeePass auto-type feature. This simulates the typing of keys on your keyboard so with appropriate use of tabs, spaces and other characters you may be able to submit a login through that method. 
 
 Please do let us know on the forum when you find sites that don't work. We'll definitely take a look into it and see if we can improve KeeFox in the future so that it works with even more sites. Unfortunately, we may not always be able to respond to each individual report.
 
@@ -113,13 +127,13 @@ This indicates that there is something different about that password that was su
 
 When the KeePassRPC plugin does not get loaded correctly, there can be a variety of reasons, most of which will require you to upgrade (or sometimes downgrade) one or more of the components on your system.
 
-### KeeFox 1.2.7 on Windows XP
+### Windows users
 
-You might be running an old version of the .NET Framework.
+There are no known reasons for this problem if you are using the latest version of KeeFox and KeePass (and Windows Vista or newer).
 
-KeeFox 1.2.7 works only with .NET 3 and higher (which comes installed by default with Windows Vista and higher).
+If you do suffer from the problem, it is probably due to a corruption in your Windows installation (sometimes specifically the Microsoft .NET windows component) so repairing Windows and/or reinstalling the .NET Framework might help. These problems are often caused by malware so make sure you thoroughly test for and eridicate any viruses, spyware, etc.
 
-You can fix the problem by installing a newer version of the .NET framework from Microsoft's website or by downgrading KeeFox to 1.2.3 (or, if available, upgrading to KeeFox 1.3). You will also have to manually delete the KeePassRPC.plgx plugin from your KeePass plugins folder.
+If that doesn't help, you'll need to follow the guidelines in the [Debug the problem](#debug-the-problem) section and report your findings on the [support forum](http://keefox.org/help/forum) or in an issue here on github.
 
 ### Linux and Mac users
 
@@ -129,7 +143,7 @@ We try to work around as many bugs as possible and most stable versions of KeeFo
 
 Please make sure you have read the information on this wiki about running KeeFox on Linux/Mono.
 
-### Debug the problem
+## Debug the problem
 
 If the above tips don't help, you can run KeePass from the command line / terminal with some extra parameters to enable some debug logging which may be useful to diagnose the problem (if you don't understand the output, you can post it for others to help with).
 
@@ -140,6 +154,16 @@ The following are the most useful:
 --saveplgxcr : This makes KeePass output detailed information about why it was unable to build the plugin. KeePass will tell you where to find the file with the output.
 
 --KPRPCDebug= : Output KeePassRPC plugin debug information to a location of your choosing. E.g.: --KPRPCDebug=c:\temp\kprpc-debug.log
+
+## Certificate problems
+
+**This section only applies to KeeFox < 1.3:** If you have tried all the basic troubleshooting tips and still can't get KeeFox to see that KeePass is running, your Windows certificate store may require some maintenance. This seems to happen most frequently when moving accounts between computers or reinstalling windows.
+
+The KeePassRPC plugin that KeeFox uses to communicate with KeePass automatically generates a security certificate which it uses to encrypt the communication between KeePass and KeeFox. If this certificate becomes invalid for any reason or does not match what KeePassRPC and KeeFox are expecting you will need to delete the certificate and reinstall KeeFox (so that it creates a new one).
+
+Type "mmc.exe certmgr.msc" into the Windows 7 start menu (http://msdn.microsoft.com/en-us/library/ms788967.aspx has more detailed instructions). Then select the "Personal" group and the "Certificates" subgroup. In the main panel you need to delete the "KeePassRPC certificate for xyz" (where xyz is related to your computer name). Now reinstall KeeFox and go through the setup process to reestablish the secure connection to KeePass.
+
+Further tips can be found by searching in the forum http://keefox.org/help/forum (and feel free to post your own tips here).
 
 ## KeePassRPC plugin does not load (no error message is displayed)
 
