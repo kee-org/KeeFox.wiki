@@ -6,6 +6,8 @@ Pay special attention to any troubleshooting advice displayed at the top of the 
 
 Once the basics are working, reading the contents of the tutorial will ensure you're up-to-date with the basic features of KeeFox version 1.5 (it has been significantly improved in 2015).
 
+If you have just upgraded to KeeFox 1.5, you might want to review the extra detail on the [Upgrading from KeeFox 1.4](https://github.com/luckyrat/KeeFox/wiki/en-|-Upgrading-from-KeeFox-1.4) page.
+
 ## Contents
 
 - [KeeFox toolbar button says "Install KeeFox"](#keefox-toolbar-button-says-install-keefox)
