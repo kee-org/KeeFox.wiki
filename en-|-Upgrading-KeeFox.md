@@ -11,6 +11,8 @@ As with the initial installation, it is possible to do all of this in a more man
 
 Sometimes upgrades from or to particular KeeFox versions only require the first step above and other times, it can be a little more complex. Those edge cases are explained separately:
 
-[en-|-Upgrading-from-KeeFox-1.1](en-|-Upgrading-from-KeeFox-1.1)
+[Upgrading from KeeFox 1.1](en-|-Upgrading-from-KeeFox-1.1)
 
-[en-|-Upgrading-from-KeeFox-1.2](en-|-Upgrading-from-KeeFox-1.2)
+[Upgrading from KeeFox 1.2](en-|-Upgrading-from-KeeFox-1.2)
+
+[Upgrading from KeeFox 1.4](en-|-Upgrading-from-KeeFox-1.4)
