@@ -1,6 +1,4 @@
-**This page contains a list of things to be aware of and possible solutions to problems that arise during an upgrade from KeeFox 1.4 to 1.5 or higher.**
-
-If you have any feedback regarding the upgrade to 1.5 Beta, please feel free to edit this page accordingly but unless you're certain the reasoning behind your edit and the scope of affected users is completely clear, please at least include an explanatory note or preferably discuss it in an issue on github or a post on the support forum so I can make sure we get the right balance between explaining potential problems/solutions and actually fixing problems before the final v1.5 release.
+This page contains a list of things to be aware of and possible solutions to problems that arise during an upgrade from KeeFox 1.4 to 1.5 or higher.
 
 ## Common problems after the upgrade:
 
