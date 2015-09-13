@@ -10,8 +10,8 @@ If you have just upgraded to KeeFox 1.5, you might want to review the extra deta
 
 ## Contents
 
-- [KeeFox toolbar button says "Install KeeFox"](#keefox-toolbar-button-says-install-keefox)
-- [KeeFox toolbar button says "Launch KeePass"](#keefox-toolbar-button-says-launch-keepass)
+- [KeeFox panel has an "Install KeeFox" button](#keefox-panel-has-an-install-keefox-button)
+- [KeeFox panel has a "Launch KeePass" button](#keefox-panel-has-a-launch-keepass-button)
 - [I have to enter a password every time I load KeeFox](#i-have-to-enter-a-password-every-time-i-load-keefox)
   - [KeePassRPC Authorisation](#keepassrpc-authorisation)
   - [Firefox/Thunderbird master password](#firefoxthunderbird-master-password)
@@ -26,7 +26,9 @@ If you have just upgraded to KeeFox 1.5, you might want to review the extra deta
 - [Certificate problems](#certificate-problems)
 - [KeePassRPC plugin does not load (no error message is displayed)](#keepassrpc-plugin-does-not-load-no-error-message-is-displayed)
 
-## KeeFox toolbar button says "Install KeeFox"
+## KeeFox panel has an "Install KeeFox" button
+
+![Screenshot of install message](https://github.com/luckyrat/KeeFox/wiki/images/Install-message.png)
 
 This suggests that KeeFox has been unable to automatically setup on your system.
 
@@ -41,7 +43,9 @@ If you can't find the setup page try loading it directly by pasting one of the f
 If the setup page doesn't work for some reason, any error message displayed on the page might help but if not you'll probably want to read about how to perform a [manual setup](https://github.com/luckyrat/KeeFox/wiki/en-|-Getting-started#manual-installation). It's fairly straight forward but not as easy and quick as the automatic setup so if you manage to get KeeFox setup and working using the manual method, any tips you can post on the [forum](http://keefox.org/help/forum) to help us understand what situations require a manual setup would be appreciated.
 
 
-## KeeFox toolbar button says "Launch KeePass"
+## KeeFox panel has a "Launch KeePass" button
+
+![Screenshot of launch message](https://github.com/luckyrat/KeeFox/wiki/images/Launch-message.png)
 
 KeeFox thinks that the basic setup steps have been completed but occasionally it will be unable to detect a problem with an upgrade from an earlier version of KeeFox. So the first thing to do is check that the KeePassRPC plugin is actually installed in KeePass > Tools menu > Plugins. Secondly, check that the version of KeePassRPC is correct in the Plugins dialog. If in doubt, try the appropriate "chrome://...upgrade=1" links in the above section and re-run the setup process (on Windows) or follow the [manual instructions](https://github.com/luckyrat/KeeFox/wiki/en-|-Getting-started#manual-installation).
 
