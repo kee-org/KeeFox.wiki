@@ -6,7 +6,7 @@ Because KeeFox brings together two separate applications and then adds its own s
 
 When you want to make a change that will affect more than one website or password you should look in the KeeFox options panel within Firefox. You can get to this from the main KeeFox button or the standard options button in your Firefox addons manager tab.
 
-![Screenshot of options dialog](https://github.com/luckyrat/KeeFox/wiki/images/keefox-1.2-options.png)
+![Screenshot of options dialog](https://github.com/luckyrat/KeeFox/wiki/images/KeeFox-options.png)
 
 ## KeeFox per-site options dialog
 
