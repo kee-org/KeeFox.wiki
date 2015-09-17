@@ -79,7 +79,7 @@ You need to then place the KeePassRPC.plgx file into a subfolder of the KeePass 
 * Inside the Firefox extension ".xpi" package.
     * A Firefox .xpi is just a zip folder so you can just rename the file ending to ".zip" and browse the contents of the zip file to find the plgx file inside the "deps" folder.
 * Inside the extracted version of the extension in your Firefox profile directory (once the KeeFox add-on has been installed into Firefox).
-    * First, find your profile directory - the easiest way is to load "about:support" (or click on "help" / "Troubleshooting Information" in the Firefox main menu) and click the button next to "Profile Folder" in the "Application Basics" section of that page.
+    * First, find your profile directory - the easiest way is to load "about:support" (or click on "help" / "Troubleshooting Information" in the Firefox main menu) and click the button next to "Profile Folder" in the "Application Basics" section of that page. In Thunderbird, the same page can be found by going to *Help > Troubleshooting Information* in the application menu.
     * Inside your profile directory navigate to "extensions", then "keefox@chris.tomlinson" and then "deps"
 
 The final step is to make sure that KeeFox knows where to find KeePass. There are text boxes in the "KeePass" tab of the KeeFox options dialog in Firefox where you can enter these details manually but if you have installed KeePass using the standard setup file you should find that KeeFox automatically detects the correct location when Firefox is restarted.
