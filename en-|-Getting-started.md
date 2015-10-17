@@ -50,7 +50,7 @@ Either Firefox 29.0 or higher
 Or Thunderbird 29.0 or higher
 
 ### Windows Vista or higher
-* KeePass 2.15 or higher
+* KeePass 2.18 or higher
 * Microsoft .NET 2.0 or higher
 
 Windows XP is no longer officially supported; it might still work but we **strongly** recommend upgrading since it is no longer possible to secure your password data on top of that insecure operating system.
