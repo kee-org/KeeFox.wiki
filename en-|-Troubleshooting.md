@@ -1,5 +1,3 @@
-**Users of KeeFox 1.4.x or lower should try the KeeFox 1.5 beta available at the top of the [list of all versions](https://addons.mozilla.org/en-US/firefox/addon/keefox/versions/). Much of the advice below will apply to earlier versions of KeeFox, including the "current" v1.4 release offered by Mozilla but versions earlier than 1.5 have not been tested against the latest Firefox version (and are known to be broken with the [multi-process Firefox feature](http://keefox.org/news/detail/2015/06/02/multi-what) that is gradually working its way through the Firefox testing channel).**
-
 Complete the getting started tutorial first if you can: http://tutorial.keefox.org
 
 Pay special attention to any troubleshooting advice displayed at the top of the page. At the very least it should give you a clue about the type of problem that is preventing KeeFox from behaving the way you expect.
