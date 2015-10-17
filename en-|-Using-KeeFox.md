@@ -1,5 +1,3 @@
-**Users of KeeFox 1.4.x or lower should try the KeeFox 1.5 beta available at the top of the [list of all versions](https://addons.mozilla.org/en-US/firefox/addon/keefox/versions/). Much of the information below will apply to earlier versions of KeeFox, including the "current" v1.4 release offered by Mozilla but versions earlier than 1.5 have not been tested against the latest Firefox version (and are known to be broken with the [multi-process Firefox feature](http://keefox.org/news/detail/2015/06/02/multi-what) that is gradually working its way through the Firefox testing channel).**
-
 The best way to learn how to use KeeFox is to follow the introductory tutorial for new users which can be found here: http://tutorial.keefox.org/part1
 
 Once you've completed the basic and advanced tutorials you should have a good idea how you can use KeeFox to help you manage your passwords but some other useful topics are explained in this section.
