@@ -75,12 +75,12 @@ This type of password should appear if you're installing KeeFox for the first ti
 
 If you keep being asked to enter this random password it could be caused by any of the following:
 
-* You are using the default (medium) [security level](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Technical-%7C-KeePassRPC-%7C-Security-levels) and tell Firefox to delete all password data when exiting Firefox. You can check and disable this (unnecessary) option in the main Firefox Options Privacy panel; click on the "Settings" button associated with the custom configuration for "Clear history when Firefox closes"; uncheck the "saved passwords" option.
 * You have some other add-on or setting which prevents Firefox from saving the KeeFox authorisation key.
     * For example, the PassIFox addon is known to disable Firefox's internal security protection so features like Firefox Sync and addons like KeeFox will not work while PassIFox is installed.
 * You have set KeeFox (and KeePassRPC) to the high [security level](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Technical-%7C-KeePassRPC-%7C-Security-levels)
 * You have set a very short [expiry time](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Options#keepassrpc-options) for the authorisation
 * Maybe some other reasons we've not come across yet (such as problems with Firefox or KeePass being unable to save their configuration files?)
+* **Firefox 41 and lower only**: You are using the default (medium) [security level](https://github.com/luckyrat/KeeFox/wiki/en-%7C-Technical-%7C-KeePassRPC-%7C-Security-levels) and tell Firefox to delete all password data when exiting Firefox. You can check and disable this (unnecessary) option in the main Firefox Options Privacy panel; click on the "Settings" button associated with the custom configuration for "Clear history when Firefox closes"; uncheck the "saved passwords" option.
 
 ### Firefox/Thunderbird master password
 
