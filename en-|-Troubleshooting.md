@@ -102,9 +102,12 @@ If you see this error message when you start KeePass, KeeFox will be unable to c
 
 These are the most likely explanations in decreasing order of likelihood:
 
-1. You already have a version of KeePass running
-2. Someone else logged into your computer already has a version of KeePass running
-3. Another application on your machine is using one of the ports KeePassRPC requires (12536 and 12546)
+1. **You** already have a version of KeePass running.
+2. **Someone else** logged into your computer and already has a version of KeePass running.
+3. **A different application** on your machine is using one of the ports KeePassRPC requires (12536 and 12546)
+4. **Plugin files** required by KeeFox aren't properly installed. Before you try to run KeePass again, verify that you have copied `KeePassRPC.plgx` into a subfolder named `plugins` which you have placed inside the KeePass application directory.
+
+    *For example: if your KeePass application directory is named `/home/bob/KeePass`, then put `KeePassRPC.plgx` into a subfolder named `/home/bob/KeePass/plugins/`. For the list of common locations for the KeePass application directory, visit their [configuration files help page](http://keepass.info/help/base/configuration.html).*
 
 To help diagnose the cause of the error, you may want to use the Windows 7 resource monitor tool's "network" tab or equivalent monitoring tools on your operating system.
 
