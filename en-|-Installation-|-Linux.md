@@ -20,6 +20,9 @@ You probably also need to install the Mono compilers:
 You can use the [PPA](https://en.wikipedia.org/wiki/Personal_Package_Archive) kindly provided by [David Lechner](http://lechnology.com), or you can install it manually.
 
 ### Install KeeFox and KeePassRPC using the PPA
+
+UPDATE: Thanks to Mozilla's addon signing, the Firefox addon package (`xul-ext-keefox`) won't work with Firefox >= 43.
+
 0. Open a terminal window
 0. Type the following commands:
 
