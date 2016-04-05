@@ -9,7 +9,7 @@ Have a look at the plugin's website for an appropriate version.
 
 A: You need to install the mono compiler and a library so that KeePass can compile the plugin.
 ````
-sudo apt-get install mono-dmcs libmono-system-management4.0-cil
+sudo apt-get install mono-dmcs libmono-system-management4.0-cil libmono-system-numerics4.0-cil
 ````
 Alternatively, you can install all of the mono packages.
 ````
