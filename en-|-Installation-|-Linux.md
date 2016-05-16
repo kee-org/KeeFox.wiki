@@ -45,6 +45,12 @@ The Firefox extension saves the KeePassRPC plugin to your Firefox profile direct
 
          sudo cp 'KeePassRPC.plgx' '/usr/lib/keepass2/plugins/'
 
+#### Install additional plugin dependencies (Ubuntu 16.04 only)
+
+On Ubuntu 16.04, you will also need to install two additional dependencies with:
+
+        sudo apt-get install libmono-system-configuration-install4.0-cil libmono-system-management4.0-cil
+
 ### Finalize the installation (for both methods)
 Start `keepass2` (it should show a dialog while it processes the new plugin) and restart Firefox if you have not already. A dialog should pop up prompting you to authorize KeeFox.
 
