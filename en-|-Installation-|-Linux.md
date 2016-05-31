@@ -57,7 +57,7 @@ If you get a popup saying
 > /usr/lib/keepass2/plugins/KeePassRPC.plgx
 > Have a look at the plugin's website for an appropriate version.
 
-and clearing the plugin cache did not solve the problem, according to [#657](../../issues/657), you may also need to install another 4 additional dependencies:
+and clearing the plugin cache did not solve the problem, according to [#657](../issues/657), you may also need to install another 4 additional dependencies:
 
         sudo apt-get install libmono-csharp4.0c-cil libmono-microsoft-csharp4.0-cil mono-dmcs mono-mcs
 
