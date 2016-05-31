@@ -51,6 +51,17 @@ On Ubuntu 16.04, you will also need to install two additional dependencies with:
 
         sudo apt-get install libmono-system-configuration-install4.0-cil libmono-system-management4.0-cil
 
+If you get a popup saying
+
+> The following plugin is incompatible with the current KeePass version:
+> /usr/lib/keepass2/plugins/KeePassRPC.plgx
+> Have a look at the plugin's website for an appropriate version.
+
+and clearing the plugin cache did not solve the problem, according to [#657](../../issues/657), you may also need to install another 4 additional dependencies:
+
+        sudo apt-get install libmono-csharp4.0c-cil libmono-microsoft-csharp4.0-cil mono-dmcs mono-mcs
+
+
 ### Finalize the installation (for both methods)
 Start `keepass2` (it should show a dialog while it processes the new plugin) and restart Firefox if you have not already. A dialog should pop up prompting you to authorize KeeFox.
 
