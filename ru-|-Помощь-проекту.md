@@ -13,4 +13,5 @@ KeeFox is developed (for the most part) by one person in spare time around a ful
 * [Взаимная поддержка](en-|-Contributing-|-Peer-Support)
 
 * [Распространение / маркетинг](en-|-Contributing-|-Marketing)
+
 Если вы просто хотите сказать спасибо, вы можете пожертвовать денежное вознаграждение через [сайт дополнений Mozilla](https://addons.mozilla.org/ru-RU/firefox/addon/keefox/developers).
