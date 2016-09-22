@@ -82,4 +82,11 @@ You need to then place the KeePassRPC.plgx file into a subfolder of the KeePass 
     * First, find your profile directory - the easiest way is to load "about:support" (or click on "Help" / "Troubleshooting Information" in the Firefox/Thunderbird main menu) and click the button next to "Profile Folder" in the "Application Basics" section of that page.
     * Inside your profile directory navigate to "extensions", then "keefox@chris.tomlinson" and then "deps"
 
+There is a possibility that KeePass plugins directory contains non-matching version of KeePassRPC.plgx with Firefox plugin version - which will result in such error in logs:
+
+> :ERROR: You must downgrade to version 67072 or upgrade KeePassRPC to match your version of KeeFox. Going to initiate the upgrade wizard now.
+
+To avoid this version make sure both versions matches (for example firefox plugin 1.6.3 does not match with KeePassPlugin version 1.6.0.0)
+
+
 The final step is to make sure that KeeFox knows where to find KeePass. There are text boxes in the "KeePass" tab of the KeeFox options dialog in Firefox where you can enter these details manually but if you have installed KeePass using the standard setup file you should find that KeeFox automatically detects the correct location when Firefox is restarted.
