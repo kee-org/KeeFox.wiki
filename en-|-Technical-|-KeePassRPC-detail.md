@@ -209,7 +209,7 @@ The table below explains where the secret key is stored.
 
 <tr><td><b>Medium</b></td>
 <td>Firefox password storage file (may be unencrypted)**</td>
-<td>KeePass config file (encrypted - strength depends on your windows logon password)</td></tr>
+<td>KeePass config file (Windows users: encrypted - strength depends on your windows logon password; Linux/Mac users: protected only by standard filesystem permission ACLs)</td></tr>
 <tr><td><b>Low</b></td>
 <td>about:config (unencrypted)</td>
 <td>KeePass config file (unencrypted)</td></tr>
