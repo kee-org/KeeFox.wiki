@@ -29,7 +29,7 @@ For all KeeFox versions, you can either...
 
 **KeeFox < 1.3:** e.g. KeePass.exe -KeePassRPCPort:00000
 
-**KeeFox >= 1.3:** e.g. KeePass.exe -webSocketPort:00000
+**KeeFox >= 1.3:** e.g. KeePass.exe -KeePassRPCWebSocketPort:00000
 
 NB: In some circumstances you can get away with only changing the setting in KeeFox options but it will inevitably lead to confusion when KeeFox suddenly stops working or starts communicating with a different KeePass instance so it is highly recommended that you do change it.
 
