@@ -2,13 +2,13 @@ Procedures to install and set up KeeFox on Linux.
 
 # Debian, Ubuntu, Mint
 ## Install KeePass 2
-KeePass 2 is available as the `keepass2` package. KeeFox requires version 2.19 or higher.
+KeePass 2 is available as the `keepass2` package. KeeFox requires version 2.34 or higher.
 
-For Ubuntu Precise, the packaged version is too old, so you must first add the [KeePass 2 PPA](https://launchpad.net/~jtaylor/+archive/keepass). Add `ppa:jtaylor/keepass` to the software sources, either through the GUI or by running
+For Ubuntu Precise, Trusty and Xenial, the packaged version is too old, so you must first add the [KeePass 2 PPA](https://launchpad.net/~jtaylor/+archive/keepass). Add `ppa:jtaylor/keepass` to the software sources, either through the GUI or by running
 
     sudo add-apt-repository ppa:jtaylor/keepass
 
-In [Ubuntu Quantal or later](http://packages.ubuntu.com/source/quantal/keepass2), and [Debian Wheezy or later](http://packages.debian.org/wheezy/keepass2), simply install the package from the repositories:
+In [Ubuntu Yakkety or later](https://packages.ubuntu.com/source/yakkety/keepass2), and [Debian Wheezy or later](http://packages.debian.org/wheezy/keepass2), simply install the package from the repositories:
 
     sudo apt-get install keepass2
 
