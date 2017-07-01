@@ -8,7 +8,7 @@ Ce manuel est divisé en sections...
 
 [Guide de démarrage](en-|-Getting-started): De l'information qui peut vous aider pour commencer à utiliser KeeFox.
 
-[Utiliser KeeFox](en-|-Using KeeFox): Une fois que vous avez acquis les bases vous trouverez de l'information utile dans cette section.
+[Utiliser KeeFox](en-|-Using-KeeFox): Une fois que vous avez acquis les bases vous trouverez de l'information utile dans cette section.
 
 [Options / Configuration](en-|-Options): Découvrez toutes les options que vous pouvez changer pour personnaliser votre installation de KeeFox.
 
