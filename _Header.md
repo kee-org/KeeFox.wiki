@@ -1,0 +1,1 @@
+Kee 2.0 will be released soon: [http://keefox.org/news/detail/2017/09/19/introducing-kee-20](http://keefox.org/news/detail/2017/09/19/introducing-kee-20)
