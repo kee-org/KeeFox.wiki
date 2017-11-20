@@ -12,7 +12,7 @@ This manual is divided into sections...
 
 [Getting started](en-|-Getting-started): Information that can help you to start using KeeFox.
 
-[Using KeeFox](en-|-Using KeeFox): Once you've got the basics set up you will find some useful information in this section.
+[Using KeeFox](en-|-Using-KeeFox): Once you've got the basics set up you will find some useful information in this section.
 
 [Options / Configuration](en-|-Options): Find out about all the options you can change in order to personalise your KeeFox setup.
 
