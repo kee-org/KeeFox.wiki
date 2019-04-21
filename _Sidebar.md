@@ -1,9 +1,7 @@
-## [Kee 2.0 is now released](https://addons.mozilla.org/firefox/addon/keefox/)
+## OLD INFORMATION
 
-This manual was written for KeeFox 1.7 and earlier. Some of it will still apply to Kee 2.0 but much of it will not so USE CAUTION.
+The information in this Wiki is out of date.
 
-In the coming months we will update this manual to more accurately reflect the things it is still useful for - namely old versions of Firefox, other browsers based on similar technology and Thunderbird.
+It is only of interest if you are using the old add-on called KeeFox in a very old (insecure) version of Firefox or other browsers based on the old Firefox XUL technology.
 
-At the same time, we'll continue developing the [replacement manual for Kee 2.0](https://forum.kee.pm/tags/documentation).
-
-For Kee 2.0 support, make sure you've ready the [information on the new community forum](https://forum.kee.pm/t/help-and-support/24/4) before diving into this manual.
+Read the [manual for Kee and KeeBird](https://forum.kee.pm/tags/documentation) instead.
